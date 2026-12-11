@@ -1,0 +1,54 @@
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Python development tools
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# LaTeX compilation files
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+
+# LyX backup files
+*.lyx~
+*.lyx#
+*.lyx.bak
+
+# Editor backup files (Emacs, Geany, etc.)
+*~
+\#*\#
+.\#*
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Local credentials and configuration
+.env
+.env.local
