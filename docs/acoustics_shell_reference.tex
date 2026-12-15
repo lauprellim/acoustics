@@ -1,0 +1,520 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+
+\title{PHYS 170: Acoustics\\Shell Command Reference}
+\author{}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+This reference summarizes the principal networking, ALSA, and SoX commands discussed while preparing the Raspberry Pi 3 audio generator and the Raspberry Pi Zero 2 W collectors. Commands are intended for a Linux shell on the Pi unless otherwise indicated. Some were suggested for later testing rather than actually executed. Replace example filenames, addresses, and device numbers with the appropriate values for the machine in use.
+
+\section{Networking}
+
+\subsection{NetworkManager and Wi-Fi}
+
+\begin{verbatim}
+nmcli con show
+\end{verbatim}
+Lists saved NetworkManager connection profiles, whether or not they are currently active. The abbreviation \texttt{con} stands for \texttt{connection}.
+
+\begin{verbatim}
+nmcli con show --active
+\end{verbatim}
+Lists only the currently active connections.
+
+\begin{verbatim}
+nmcli con show DuqNet
+\end{verbatim}
+Displays the settings associated with the saved university Wi-Fi profile.
+
+\begin{verbatim}
+nmcli con show miller-office-2.4g
+\end{verbatim}
+Displays the settings associated with the private laboratory Wi-Fi profile.
+
+\begin{verbatim}
+nmcli dev status
+\end{verbatim}
+Lists network devices, their types, connection states, and active profiles.
+
+\begin{verbatim}
+nmcli dev show wlan0
+\end{verbatim}
+Displays detailed information about the wireless interface, including IP addresses and other network settings.
+
+\begin{verbatim}
+nmcli dev wifi list
+\end{verbatim}
+Lists available wireless networks, with information such as signal strength and security type.
+
+\begin{verbatim}
+sudo nmcli --ask con up DuqNet
+\end{verbatim}
+Activates the saved DuqNet profile. The \texttt{--ask} option allows NetworkManager to prompt for credentials or other missing information.
+
+\begin{verbatim}
+sudo nmcli con up miller-office-2.4g
+\end{verbatim}
+Activates the private laboratory network. With one wireless interface, NetworkManager normally disconnects from the previously active Wi-Fi network.
+
+\begin{verbatim}
+sudo nmcli con down DuqNet
+\end{verbatim}
+Explicitly deactivates the DuqNet connection.
+
+\begin{verbatim}
+sudo nmcli con down miller-office-2.4g
+\end{verbatim}
+Explicitly deactivates the private laboratory connection.
+
+\begin{verbatim}
+sudo nmcli con modify miller-office-2.4g connection.autoconnect no
+\end{verbatim}
+Prevents NetworkManager from automatically activating the private network, which is useful when deliberately switching between networks. Substitute \texttt{yes} to restore automatic connection.
+
+\begin{verbatim}
+ip -4 addr show wlan0
+\end{verbatim}
+Displays the IPv4 address and prefix length assigned to the wireless interface.
+
+\subsection{Creating profiles on a fresh installation}
+
+The following is the initial DuqNet profile-creation command from our setup work, with the account name replaced by a placeholder. It is useful as a reference, but the system CA trust configuration did not work with the certificate chain presented by DuqNet during our test.
+
+\begin{verbatim}
+sudo nmcli connection add type wifi ifname wlan0 \
+    con-name DuqNet ssid DuqNet \
+    wifi-sec.key-mgmt wpa-eap \
+    802-1x.eap peap \
+    802-1x.phase2-auth mschapv2 \
+    802-1x.identity USERNAME \
+    802-1x.system-ca-certs yes \
+    802-1x.domain-suffix-match duq.edu \
+    802-1x.password-flags 2 \
+    connection.autoconnect no
+\end{verbatim}
+Creates an enterprise Wi-Fi profile for PEAP with MSCHAPv2 inner authentication, system CA trust, a server-domain restriction, and a password that is not saved. It also disables automatic connection. Substitute your university username and use the CA and server validation settings confirmed by university IT.
+
+\begin{verbatim}
+sudo nmcli --ask dev wifi connect miller-office-2.4g
+\end{verbatim}
+Creates and activates a profile for the private Wi-Fi network, prompting for the password if necessary. This is a setup example for a fresh collector; use \texttt{con up} once a profile already exists.
+
+\paragraph{Operational notes.} Switch networks from the Pi's local console when possible; doing so over SSH can terminate the session. The saved DuqNet profile was configured for WPA-Enterprise using PEAP and MSCHAPv2. During troubleshooting, certificate validation was disabled to establish connectivity. This is not a secure configuration for routine use or replication on the collectors: obtain the appropriate CA certificate and validation settings from university IT before relying on that profile. Passwords are intentionally omitted from this reference.
+
+\subsection{Downloading audio and other files}
+
+\begin{verbatim}
+curl -O https://www.theoryofpaul.net/private/audio/test.wav
+\end{verbatim}
+Downloads the specified file, retaining the remote filename. The filename here is illustrative.
+
+\begin{verbatim}
+curl -fLO https://www.theoryofpaul.net/private/audio/test.wav
+\end{verbatim}
+Downloads the file, follows HTTP redirects (\texttt{-L}), and treats HTTP error responses as failures (\texttt{-f}). The uppercase \texttt{-O} retains the remote filename.
+
+\begin{verbatim}
+curl -o local.wav https://www.theoryofpaul.net/private/audio/test.wav
+\end{verbatim}
+Downloads the file using an explicitly chosen local filename instead of the remote name.
+
+\begin{verbatim}
+curl -I https://www.theoryofpaul.net/private/audio/test.wav
+\end{verbatim}
+Requests HTTP headers only, useful for inspecting the server response without downloading the audio body.
+
+\begin{verbatim}
+curl -L https://www.theoryofpaul.net/private/audio/
+\end{verbatim}
+Retrieves the directory URL, following redirects. If the server permits directory listings, the returned HTML may contain links to the available files.
+
+\begin{verbatim}
+wget https://www.theoryofpaul.net/private/audio/test.wav
+\end{verbatim}
+Downloads a single file. Unlike curl without output options, wget normally saves the result to disk.
+
+\begin{verbatim}
+wget -r -l 1 -np -nd -A "*.wav" \
+    https://www.theoryofpaul.net/private/audio/
+\end{verbatim}
+Retrieves linked WAV files when directory listings or suitable links are available: recursion (\texttt{-r}), depth one (\texttt{-l 1}), no parent directories (\texttt{-np}), no local directory hierarchy (\texttt{-nd}), and the WAV filename filter (\texttt{-A}).
+
+\begin{verbatim}
+curl -O 'https://www.theoryofpaul.net/private/audio/test[1-5].wav'
+\end{verbatim}
+Requests five predictable filenames, from \texttt{test1.wav} to \texttt{test5.wav}, using curl's URL expansion. This does not discover remote filenames. An ordinary shell wildcard such as \verb|*.wav| cannot enumerate a remote HTTP directory.
+
+\subsection{SSH and secure file transfer}
+
+\begin{verbatim}
+ls -al ~/.ssh
+\end{verbatim}
+Inspects the local SSH directory for configuration files, public and private keys, and known hosts.
+
+\begin{verbatim}
+ssh-keygen -t ed25519 -C "acoustics-pi"
+\end{verbatim}
+Generates an Ed25519 key pair for outgoing SSH authentication. Do not overwrite an existing key. The comment identifies the key but is not used for authentication.
+
+\begin{verbatim}
+cat ~/.ssh/id_ed25519.pub
+\end{verbatim}
+Displays the public key, which can be added to GitHub or another server that permits public-key authentication. Never upload or share the corresponding private key.
+
+\begin{verbatim}
+ssh -T git@github.com
+\end{verbatim}
+Tests GitHub SSH authentication without requesting an interactive terminal. GitHub reports successful authentication but does not provide shell access.
+
+\begin{verbatim}
+emacs ~/.ssh/config
+\end{verbatim}
+Edits the user's SSH client configuration. The following host-specific entry was used successfully for the existing legacy web server:
+
+\begin{verbatim}
+Host theoryofpaul.net theoryofpaul
+    HostName ftp.theoryofpaul.net
+    User lauprellim
+    Port 22
+    IdentitiesOnly yes
+    HostKeyAlgorithms +ssh-rsa
+    PubkeyAcceptedAlgorithms +ssh-rsa
+    KexAlgorithms +diffie-hellman-group-exchange-sha1
+\end{verbatim}
+Defines two aliases for the server and permits the legacy algorithms needed by that host. The plus sign adds an algorithm to the default list. Keep these exceptions confined to this host and remove them when the server is upgraded.
+
+\begin{verbatim}
+chmod 700 ~/.ssh
+\end{verbatim}
+Restricts access to the SSH directory to its owner.
+
+\begin{verbatim}
+chmod 600 ~/.ssh/config
+\end{verbatim}
+Restricts read and write access to the SSH client configuration to its owner.
+
+\begin{verbatim}
+ssh theoryofpaul
+\end{verbatim}
+Connects to the web server using the saved host alias. Verify an unfamiliar server host-key fingerprint against a trusted copy before accepting it.
+
+\begin{verbatim}
+sftp theoryofpaul
+\end{verbatim}
+Starts an interactive secure file-transfer session with the server, if its SFTP service is supported.
+
+\begin{verbatim}
+scp theoryofpaul:~/www/private/audio/example.wav .
+\end{verbatim}
+Copies an example remote file into the current local directory. The remote filesystem path is illustrative and may differ from its HTTP URL. If the older server does not support SFTP, modern scp may require the legacy protocol option (uppercase \texttt{-O}).
+
+\section{ALSA: Advanced Linux Sound Architecture}
+
+ALSA provides the Linux audio interface used to communicate with the DAC+ on the generator and, eventually, the Codec Zero on the collectors.
+
+\begin{verbatim}
+sudo apt install alsa-utils
+\end{verbatim}
+Installs ALSA command-line utilities, including aplay, arecord, speaker-test, and alsactl.
+
+\subsection{Hardware identification and diagnostics}
+
+\begin{verbatim}
+cat /proc/asound/cards
+\end{verbatim}
+Displays the sound cards currently registered with ALSA and their identifiers.
+
+\begin{verbatim}
+aplay -l
+\end{verbatim}
+Lists hardware playback devices and their card and device numbers.
+
+\begin{verbatim}
+arecord -l
+\end{verbatim}
+Lists hardware capture devices. The DAC+ is an output-only board; recording will be tested separately on the Codec Zero.
+
+\begin{verbatim}
+ls -l /dev/snd/
+\end{verbatim}
+Lists audio device nodes exposed by the kernel.
+
+\begin{verbatim}
+lsmod | grep snd
+\end{verbatim}
+Lists loaded kernel modules whose names or output contain \texttt{snd}, helping identify active sound drivers.
+
+\begin{verbatim}
+modinfo snd-soc-iqaudio-codec
+\end{verbatim}
+Displays information about the available IQaudIO Codec machine driver.
+
+\begin{verbatim}
+modinfo snd-soc-da7213
+\end{verbatim}
+Displays information about the DA7213-family codec driver used by the Codec Zero's DA7212 audio codec.
+
+\begin{verbatim}
+modinfo snd-soc-bcm2835-i2s
+\end{verbatim}
+Displays information about the Raspberry Pi I2S audio interface driver. Unlike lsmod, modinfo can report an available module even when it is not loaded.
+
+\begin{verbatim}
+find /boot/firmware/overlays -iname '*dac*'
+\end{verbatim}
+Searches the Raspberry Pi device-tree overlay directory for DAC-related files.
+
+\begin{verbatim}
+grep -a . /proc/device-tree/hat/*
+\end{verbatim}
+Attempts to display nonempty HAT device-tree properties, useful for checking automatic detection. Some properties contain binary data, and the directory may not exist if no HAT was detected.
+
+\subsection{Playback}
+
+\begin{verbatim}
+aplay -D plughw:1,0 filename.wav
+\end{verbatim}
+Plays a WAV file using card 1, device 0, allowing ALSA to convert sample format, sample rate, or channel count where necessary. Replace the example card and device numbers with those reported by \texttt{aplay -l}.
+
+\begin{verbatim}
+aplay -D hw:1,0 filename.wav
+\end{verbatim}
+Plays through the hardware PCM device directly, without the automatic format conversion provided by \texttt{plughw}. The audio format must be supported by the device.
+
+\begin{verbatim}
+aplay -D plughw:1,0 *.wav
+\end{verbatim}
+Plays all WAV files in the current directory sequentially. Here the local shell expands the wildcard into a list of filenames.
+
+\begin{verbatim}
+speaker-test -D plughw:1,0 -c 2 -t sine -f 440
+\end{verbatim}
+Produces a 440 Hz sine test signal on a two-channel playback device, alternating the tested channel. Press Ctrl+C to stop.
+
+\paragraph{Playback precautions.} Start with low monitor volume. The DAC+ RCA connectors provide unbalanced line-level outputs, not amplified loudspeaker outputs. When connecting RCA-to-XLR cables to an audio interface, disable phantom power and use a suitable line-level input.
+
+\subsection{Preparation for Codec Zero}
+
+\begin{verbatim}
+git clone https://github.com/raspberrypi/Pi-Codec.git
+\end{verbatim}
+Downloads the official Raspberry Pi codec configuration repository. It includes the following mixer state for the onboard microphone:
+
+\begin{verbatim}
+Codec_Zero_OnboardMIC_record_and_SPK_playback.state
+\end{verbatim}
+We have not yet tested or applied this state on the collector hardware.
+
+\section{SoX: Sound eXchange}
+
+SoX is a collection of command-line audio utilities. The \texttt{soxi} command reports audio-file properties; \texttt{sox} generates, converts, processes, and analyzes sample data. The related \texttt{play} and \texttt{rec} commands provide audio playback and recording.
+
+\begin{verbatim}
+sudo apt install sox libsox-fmt-all
+\end{verbatim}
+Installs SoX and additional audio-format support. The basic sox package includes soxi.
+
+\subsection{Inspecting audio files}
+
+\begin{verbatim}
+soxi filename.wav
+\end{verbatim}
+Reports the file's channels, sample rate, precision, duration, size, bit rate, and encoding, without modifying it.
+
+\begin{verbatim}
+soxi *.wav
+\end{verbatim}
+Reports audio properties for every WAV file in the current directory.
+
+\begin{verbatim}
+soxi -r filename.wav
+\end{verbatim}
+Reports only the sample rate, in samples per second.
+
+\begin{verbatim}
+soxi -c filename.wav
+\end{verbatim}
+Reports the number of channels.
+
+\begin{verbatim}
+soxi -b filename.wav
+\end{verbatim}
+Reports the sample precision in bits.
+
+\begin{verbatim}
+soxi -D filename.wav
+\end{verbatim}
+Reports the duration in seconds as a decimal number.
+
+\begin{verbatim}
+soxi -s filename.wav
+\end{verbatim}
+Reports the number of samples per channel.
+
+\begin{verbatim}
+soxi -e filename.wav
+\end{verbatim}
+Reports the sample encoding, such as signed integer PCM.
+
+\subsection{Generating audio}
+
+\begin{verbatim}
+sox -n -r 48000 -b 16 sine.wav synth 5 sine 440 vol 0.25
+\end{verbatim}
+Generates a five-second, 440 Hz sine wave with a peak amplitude of approximately 0.25 of digital full scale. The null input (\texttt{-n}) means no source file is required. The output sample rate is 48 kHz (\texttt{-r}), the precision is 16 bits (\texttt{-b}), and \texttt{synth 5} specifies five seconds. The \texttt{vol} effect scales amplitude.
+
+\begin{verbatim}
+sox -n -r 48000 -b 16 burst.wav synth 0.1 sine 1000 vol 0.25
+\end{verbatim}
+Generates a 100-millisecond tone burst at 1 kHz, with peak amplitude approximately 0.25.
+
+\begin{verbatim}
+sox -n a3.wav synth 3 sine 220 vol 0.25
+\end{verbatim}
+Generates a three-second sine wave at 220 Hz (A3).
+
+\begin{verbatim}
+sox -n a4.wav synth 3 sine 440 vol 0.25
+\end{verbatim}
+Generates a three-second sine wave at 440 Hz (A4), one octave above A3.
+
+\begin{verbatim}
+sox -n a5.wav synth 3 sine 880 vol 0.25
+\end{verbatim}
+Generates a three-second sine wave at 880 Hz (A5), one octave above A4.
+
+\begin{verbatim}
+sox -n square.wav synth 3 square 440 vol 0.1
+\end{verbatim}
+Generates a three-second square wave with fundamental frequency 440 Hz.
+
+\begin{verbatim}
+sox -n saw.wav synth 3 sawtooth 440 vol 0.1
+\end{verbatim}
+Generates a three-second sawtooth wave with fundamental frequency 440 Hz. Square and sawtooth waves can illustrate the relationship between waveform and harmonic spectrum, although their sampled spectra are not ideal continuous-time spectra.
+
+\begin{verbatim}
+sox -n white.wav synth 5 whitenoise vol 0.1
+\end{verbatim}
+Generates five seconds of white noise, with approximately constant power spectral density per unit frequency.
+
+\begin{verbatim}
+sox -n -r 48000 -b 16 pink.wav synth 5 pinknoise vol 0.25
+\end{verbatim}
+Generates five seconds of pink noise, whose power spectral density is approximately inversely proportional to frequency, giving roughly equal power per octave.
+
+\begin{verbatim}
+sox -n -r 48000 -b 16 sweep.wav synth 10 sine 20/20000 vol 0.25
+\end{verbatim}
+Generates a ten-second logarithmic sine sweep from 20 Hz to 20 kHz. The slash separates the initial and final frequencies and specifies logarithmic frequency variation.
+
+\begin{verbatim}
+sox -n -r 48000 -b 16 linear.wav synth 10 sine 20-20000 vol 0.25
+\end{verbatim}
+Generates the corresponding linear frequency sweep, using a hyphen instead of a slash. This is a companion example of the sweep syntax discussed in the thread.
+
+\paragraph{Measurement note.} For repeatable laboratory stimuli, explicitly specify sample rate, precision, and number of channels (for example, \texttt{-c 1} for mono). Digital amplitude is not an absolute acoustic sound pressure level. The loudspeaker, volume settings, room, and microphone calibration determine the measured SPL.
+
+\subsection{Amplitude and signal statistics}
+
+\begin{verbatim}
+sox -n tone1.wav synth 3 sine 440 vol 0.5
+\end{verbatim}
+Generates a three-second 440 Hz sine wave at half of full-scale peak amplitude.
+
+\begin{verbatim}
+sox -n tone2.wav synth 3 sine 440 vol 0.25
+\end{verbatim}
+Generates a corresponding tone at one-quarter amplitude, approximately 6.02 dB below tone1.
+
+\begin{verbatim}
+sox -n tone3.wav synth 3 sine 440 vol 0.125
+\end{verbatim}
+Generates a corresponding tone at one-eighth amplitude, another 6.02 dB lower. Each halving corresponds to $20\log_{10}(0.5)\approx -6.02$ dB.
+
+\begin{verbatim}
+sox tone1.wav -n stat
+\end{verbatim}
+Reports sample statistics, including maximum, minimum, and RMS amplitude. The null output (\texttt{-n}) discards processed audio; no new audio file is produced.
+
+\subsection{Digital filtering}
+
+\begin{verbatim}
+sox white.wav low.wav lowpass 500
+\end{verbatim}
+Applies a low-pass filter with cutoff frequency 500 Hz and saves the result to low.wav.
+
+\begin{verbatim}
+sox white.wav high.wav highpass 5000
+\end{verbatim}
+Applies a high-pass filter with cutoff frequency 5 kHz and saves the result to high.wav.
+
+\begin{verbatim}
+sox white.wav band.wav bandpass 1000 200
+\end{verbatim}
+Applies a band-pass filter centered at 1 kHz with a bandwidth of 200 Hz. These three examples use the previously generated white noise as a common input.
+
+\subsection{Spectrograms and time-domain data}
+
+\begin{verbatim}
+sox square.wav -n spectrogram -o square.png
+\end{verbatim}
+Produces a PNG spectrogram of the square wave. Time is on the horizontal axis, frequency on the vertical axis, and spectral magnitude is represented by color. The \texttt{-o} option sets the image filename.
+
+\begin{verbatim}
+sox white.wav -n spectrogram -o white.png
+\end{verbatim}
+Produces a spectrogram of the original white noise as a reference for comparing the filters.
+
+\begin{verbatim}
+sox low.wav -n spectrogram -o low.png
+\end{verbatim}
+Produces a spectrogram of the low-pass-filtered noise.
+
+\begin{verbatim}
+sox high.wav -n spectrogram -o high.png
+\end{verbatim}
+Produces a spectrogram of the high-pass-filtered noise.
+
+\begin{verbatim}
+sox band.wav -n spectrogram -o band.png
+\end{verbatim}
+Produces a spectrogram of the band-pass-filtered noise.
+
+\begin{verbatim}
+sox sine.wav sine.dat
+\end{verbatim}
+Exports the waveform as plain text. The first column contains time in seconds; subsequent columns contain normalized sample amplitudes, one column for each channel.
+
+\begin{verbatim}
+head sine.dat
+\end{verbatim}
+Displays the first ten lines of the exported text file, including its sample-rate and channel-count comments and initial sample values.
+
+\begin{verbatim}
+sox sine.wav short.dat trim 0 0.01
+\end{verbatim}
+Exports only the first 10 milliseconds of the waveform. At 48 kHz this corresponds to 480 samples per channel. This avoids unnecessarily large text files.
+
+SoX does not directly draw a conventional time-domain waveform graph. Its text output can be plotted with Gnuplot, or the WAV file can be read and plotted directly using Python, NumPy, SoundFile, and Matplotlib. A spectrogram is a different representation of the signal.
+
+\subsection{Documentation}
+
+\begin{verbatim}
+man soxi
+\end{verbatim}
+Opens the manual page for the audio-file information utility.
+
+\begin{verbatim}
+man sox
+\end{verbatim}
+Opens the SoX manual, including file formats, options, synthesis, filters, and analysis effects.
+
+\section{Working approach}
+
+Use SoX and ALSA for signal generation and audio operations, Python for specialized measurement and scientific visualization, and the network for coordinating experiments. The generator and collectors can be tested independently before combining them into an acoustic measurement system. Absolute SPL calibration and microphone characterization remain future work.
+
+\end{document}
