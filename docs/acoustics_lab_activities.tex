@@ -1,0 +1,232 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath}
+
+\title{PHYS 170: Acoustics\\Proposed Laboratory Activities}
+\author{}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\section*{Overview}
+
+The proposed acoustics laboratory consists of one Raspberry Pi 3 with a DAC+ audio HAT and a powered loudspeaker, and four Raspberry Pi Zero 2 W computers fitted with Codec Zero microphone HATs. The Pi 3 serves as both a programmable sound generator and an experiment coordinator. The collectors record audio locally at known spatial positions; completed recordings can then be retrieved by the coordinator for analysis on the Pi 3 or a more powerful workstation.
+
+This document proposes twenty laboratory activities in approximately increasing order of difficulty, taking into account both the physics and the technical demands of the experiments. The first activities require little mathematical preparation; the later ones could serve as demonstrations, guided laboratories, or advanced student projects. The sequence is provisional, and the suitability of the microphones and the accuracy of distributed timing remain to be established experimentally.
+
+\section{Level I: Fundamentals of Sound}
+
+These activities are suitable for the beginning of the semester and generally require only one collector. SoX can provide many of the test signals directly, without custom programming.
+
+\subsection*{1. Anatomy of a sound wave}
+Generate sinusoidal tones using SoX, record them, and examine their time-domain representations. Identify amplitude, period, and frequency. Measure the period and verify the relationship
+\[
+ f=\frac{1}{T}.
+\]
+\textit{Equipment:} Generator and one collector.
+
+\subsection*{2. Amplitude, intensity, and decibels}
+Generate tones at successively halved digital amplitudes while maintaining constant playback gain. Measure their recorded RMS amplitudes. In a linear system, halving sound pressure reduces the sound pressure level by approximately 6 dB:
+\[
+ \Delta L_p=20\log_{10}\left(\frac{p_2}{p_1}\right),\qquad
+ 20\log_{10}(0.5)\approx -6.02\ \mathrm{dB}.
+\]
+Compare the physical measurements with subjective impressions of loudness. Relative measurements do not require an absolute SPL calibration, but absolute levels do.
+
+\textit{Equipment:} Generator and one collector.
+
+\subsection*{3. Waveform, harmonics, and timbre}
+Generate sine, square, triangle, and sawtooth waves at the same fundamental frequency. Compare their time-domain waveforms, harmonic spectra, and perceived timbres. Extend the exercise to recordings of musical instruments and consider the influence of the loudspeaker and microphone on the measured spectra.
+
+\textit{Equipment:} Generator and one collector.
+
+\subsection*{4. Beats and superposition}
+Generate two slightly different frequencies, such as 440 and 443 Hz. Record the combined sound, observe the amplitude envelope, and verify that the beat frequency is the difference between the two frequencies:
+\[
+ f_{\mathrm{beat}}=|f_2-f_1|=3\ \mathrm{Hz}.
+\]
+\textit{Equipment:} Generator and one collector.
+
+\subsection*{5. White noise, pink noise, and filtering}
+Generate white and pink noise and compare their frequency spectra. White noise has constant power spectral density per unit bandwidth, whereas pink noise has approximately equal power per octave. Apply low-pass, high-pass, and band-pass filters in SoX; compare and listen to the results. Introduce the idea of frequency-dependent energy distribution.
+
+\textit{Equipment:} Generator and one collector; the exercise can also be conducted entirely in software.
+
+\section{Level II: Sound Propagation and Spatial Measurements}
+
+These experiments begin to exploit the distributed nature of the system by measuring sound at multiple locations.
+
+\subsection*{6. Inverse-square law and sound pressure over distance}
+Position four collectors at distances of 0.5, 1, 2, and 4 m from a loudspeaker. Compare the relative RMS sound pressures with the predictions for a point source in a free field, where pressure amplitude is inversely proportional to distance and intensity is inversely proportional to distance squared:
+\[
+ p_{\mathrm{rms}}\propto\frac{1}{r},\qquad I\propto\frac{1}{r^2}.
+\]
+The theoretical change in SPL is
+\[
+ \Delta L_p=-20\log_{10}\left(\frac{r_2}{r_1}\right).
+\]
+
+\begin{center}
+\begin{tabular}{r r}
+\hline
+Distance & Relative SPL \\
+\hline
+0.5 m & 0 dB \\
+1 m & $-6.02$ dB \\
+2 m & $-12.04$ dB \\
+4 m & $-18.06$ dB \\
+\hline
+\end{tabular}
+\end{center}
+
+Repeat indoors and, if practical, outdoors. Investigate deviations caused by reflections, background noise, loudspeaker directivity, and the near field. Match the collectors' relative sensitivities before comparing their levels.
+
+\textit{Equipment:} Generator and four collectors.
+
+\subsection*{7. Loudspeaker directionality}
+Position collectors at equal distances from a loudspeaker but at different angles. Repeat the measurements at several frequencies (for example, 250, 500, 1000, 2000, and 4000 Hz). Move the collectors to additional angles as needed and construct a polar plot of relative sound pressure level. Investigate how the radiation pattern changes with frequency.
+
+\textit{Equipment:} Generator and four collectors.
+
+\subsection*{8. Radiation patterns of musical instruments}
+Repeat the directionality exercise with a violin, trumpet, flute, or another acoustic instrument. Investigate whether different frequencies radiate equally in all directions. Simultaneous recordings are particularly useful here because the performer cannot reproduce each note at precisely the same level. Compare the radiation of the fundamental with that of upper harmonics.
+
+\textit{Equipment:} Four collectors and an acoustic instrument.
+
+\subsection*{9. Sound isolation and transmission}
+Place two collectors inside a room and two outside. Generate pink noise and compare the levels and spectra measured with the door open and closed. Determine which frequency bands are most effectively attenuated. This is a comparative measurement of practical sound isolation, rather than a standardized determination of transmission loss.
+
+\textit{Equipment:} Generator and four collectors.
+
+\subsection*{10. Environmental noise survey}
+Distribute collectors throughout the music building. Obtain short samples of ambient sound and compare RMS levels, frequency distributions, and changes over time. Possible topics include ventilation noise, practice-room isolation, and differences between corridors and classrooms. Absolute SPL measurements require calibration. Obtain appropriate permission and avoid recording identifiable conversations or performances without consent.
+
+\textit{Equipment:} Four collectors.
+
+\section{Level III: Interference and Room Acoustics}
+
+These exercises require more sophisticated interpretation and introduce the interaction between sound and physical spaces.
+
+\subsection*{11. Standing waves and room modes}
+Generate sustained low-frequency sinusoidal tones. Place collectors at different positions along the length of a room and map the distribution of pressure nodes and antinodes. Compare measured resonant frequencies with the predicted longitudinal modes of an idealized room of length $L$:
+\[
+ f_n=\frac{nc}{2L},\qquad n=1,2,3,\ldots
+\]
+Here $c$ is the speed of sound. Repeat the measurements at different frequencies and compare the resulting spatial patterns.
+
+\textit{Equipment:} Generator and four collectors.
+
+\subsection*{12. Acoustic absorption and reflection}
+Use short pulses or noise bursts to investigate reflections from hard surfaces, curtains, carpets, and acoustic panels. Compare their frequency-dependent effects while keeping the measurement geometry as consistent as possible. This introduces absorption as a frequency-dependent transformation, analogous in some respects to a filter. These are comparative experiments, not standardized measurements of material absorption coefficients.
+
+\textit{Equipment:} Generator and two to four collectors.
+
+\subsection*{13. Measuring the speed of sound}
+Generate a short, identifiable acoustic transient. Record it at several known distances along a straight line and measure differences in arrival times:
+\[
+ c=\frac{\Delta d}{\Delta t}.
+\]
+At approximately $20\,^{\circ}\mathrm{C}$, the expected speed is about $343\,\mathrm{m/s}$, corresponding to a travel time of about 2.92 ms per meter. Students can fit a line to travel time as a function of distance; the reciprocal of its slope (in seconds per meter) estimates the speed of sound.
+
+Distributed arrival-time measurements require calibrated recording offsets and sufficiently stable sampling clocks. A simpler preliminary version uses one collector and an identifiable wall reflection. If the source and microphone are nearly co-located and the reflection travels to the wall and back, the path-length difference is approximately twice the wall distance; otherwise, use the actual direct and reflected path lengths.
+
+\textit{Equipment:} Generator and one to four collectors.
+
+\subsection*{14. Reverberation time (RT60)}
+Generate a short broadband sound or abruptly interrupt a sustained noise signal. Record the decay and estimate the time required for the sound energy level to decrease by 60 dB. In practice, background noise may prevent observation of a full 60 dB decay. Estimate RT60 by fitting a suitable 20 or 30 dB decay interval and extrapolating to 60 dB, when the available dynamic range permits.
+
+Compare practice rooms, recording studios, classrooms, and performance halls. Investigate the effects of room size, furnishings, and acoustic treatment.
+
+\textit{Equipment:} Generator and one to four collectors.
+
+\subsection*{15. Frequency response of a room}
+Generate a logarithmic sine sweep and measure the response of the recorded signals relative to the excitation signal. Identify resonances, cancellations, and differences between listening positions. Compare a treated recording studio with an ordinary classroom.
+
+The measured response includes the loudspeaker and microphone responses as well as the room response, unless those contributions are independently characterized. This exercise can share the measurement and deconvolution tools developed for Activity 16.
+
+\textit{Equipment:} Generator and four collectors.
+
+\section{Level IV: Advanced and Capstone Projects}
+
+These projects would benefit from analysis and coordination software developed in advance. Students need not implement every DSP algorithm themselves in order to conduct meaningful experiments.
+
+\subsection*{16. Measuring a room impulse response}
+Play a logarithmic sine sweep through the loudspeaker and recover the impulse response by deconvolving the recorded signal with the excitation signal. Conceptually, the recorded sound $y(t)$ is the convolution of the excitation $x(t)$ with the system impulse response $h(t)$, plus noise $n(t)$:
+\[
+ y(t)=x(t)*h(t)+n(t).
+\]
+Identify the direct sound, early reflections, and reverberant tail. Use the impulse response to investigate frequency response, decay time, and acoustic clarity at different listening positions. Correct or assess sampling-clock drift as necessary, especially for longer sweeps. As with Activity 15, the response includes the transducers unless compensated for.
+
+\textit{Equipment:} Generator and one to four collectors.
+
+\subsection*{17. Virtual room acoustics through convolution}
+Use the impulse responses obtained in Activity 16 to transform a dry recording of speech, singing, or instrumental music. Compare the audible results for several spaces in the music building. Discuss the relationship between the measured impulse response and the perceived acoustical character of a space. This is a natural extension of the earlier distributed convolution-reverb project.
+
+\textit{Equipment:} Previously acquired impulse responses and an analysis workstation.
+
+\subsection*{18. Two-dimensional acoustic source localization}
+Position four collectors around the perimeter of a room at a known height. Produce a clap at an unknown location at approximately the same height. Calculate its location from the differences in arrival times (time difference of arrival, or TDOA).
+
+If the unknown source is at $\mathbf{s}=(x,y)$, the microphones are at known positions $\mathbf{m}_i$, and their arrival times are $t_i$, then relative to microphone 0,
+\[
+ \|\mathbf{s}-\mathbf{m}_i\|-\|\mathbf{s}-\mathbf{m}_0\|
+ =c(t_i-t_0),\qquad i=1,2,3.
+\]
+Each constraint describes a locus of possible source positions. Estimate the intersection numerically and compare the calculated position with the actual location marked on the floor. Investigate errors arising from timing offsets, reflections, and uncertainty in microphone positions.
+
+\textit{Equipment:} Four synchronized or timing-calibrated collectors.
+
+\subsection*{19. Three-dimensional acoustic source localization}
+Extend Activity 18 by positioning microphones at different heights in a non-coplanar array. Estimate the $x$, $y$, and $z$ coordinates of an impulsive sound. Four microphones are the theoretical minimum when the speed of sound is known and arrival times share a common calibrated time reference. Four may not give a unique solution in every geometry; known room boundaries may help reject ambiguous solutions. Additional microphones could provide useful redundancy.
+
+Accurate timing, known microphone positions, and identification of direct acoustic arrivals are essential. A possible demonstration would plot the estimated source position in a three-dimensional visualization.
+
+\textit{Equipment:} Four precisely synchronized or timing-calibrated collectors.
+
+\subsection*{20. Acoustic characterization of a performance space}
+A comprehensive final project combining several of the preceding experiments. Students select a room or performance space, document its dimensions and construction, and investigate its acoustic properties at multiple listening positions. Their final report might include room modes, spatial sound pressure distributions, frequency responses, reverberation times, impulse responses, and recommendations about the suitability of the space for different musical activities.
+
+\textit{Equipment:} Complete measurement system and analysis workstation.
+
+\section{Suggested Priorities for the First Semester}
+
+It is not necessary to incorporate all twenty activities into the first iteration of PHYS 170. The following sequence would integrate the new apparatus with the fundamental topics of an introductory acoustics course while leaving advanced projects available for later development.
+
+\begin{center}
+\begin{tabular}{r p{2.5in} p{2.6in}}
+\hline
+Priority & Laboratory activity & Educational value \\
+\hline
+1 & Waveforms, frequency, and amplitude & Fundamental acoustics \\
+2 & Harmonics and timbre & Direct relevance to musicians \\
+3 & Decibels and inverse-square law & Quantitative experimental science \\
+4 & Standing waves & Interference and resonance \\
+5 & Reverberation time & Practical room acoustics \\
+6 & Room impulse response & Integration of earlier concepts \\
+7 & Source localization & Advanced demonstration or final project \\
+\hline
+\end{tabular}
+\end{center}
+
+\section{Hardware, Software, and Preparatory Work}
+
+\begin{itemize}
+\item Raspberry Pi 3 with DAC+ and a powered loudspeaker for controlled acoustic excitation and coordination.
+\item Four Raspberry Pi Zero 2 W collectors with Codec Zero microphone HATs.
+\item Reference SPL meter or a compatible acoustic calibrator for absolute microphone calibration.
+\item Small stands or tripods, a tape measure, and portable USB power supplies for repeatable spatial measurements.
+\item Private Wi-Fi router for experiment coordination and automatic retrieval of completed WAV files.
+\item SoX and ALSA for signal generation, recording, playback, and basic file inspection.
+\item Python, NumPy, SciPy, and Matplotlib on the coordinator or a separate analysis workstation for specialized analysis and visualization. The collectors themselves can remain lightweight.
+\end{itemize}
+
+Before conducting these experiments with students, characterize the microphone sensitivity, frequency response, noise floor, and linearity; match relative sensitivities across collectors; disable automatic gain control if present; and establish safe playback levels. The Codec Zero is not inherently a calibrated measurement instrument, so its performance must be verified.
+
+For most amplitude and spectral measurements, it is sufficient to have every collector recording before a stimulus begins and to continue recording through the decay. Speed-of-sound and source-localization experiments require much more precise timing. Coordinating recording commands over Wi-Fi does not, by itself, synchronize the audio sampling clocks. Calibration signals, independent timing measurements, and sampling-clock drift correction may be needed. The difficulty ordering of these exercises may change once the hardware has been characterized.
+
+\section*{Pedagogical Rationale}
+
+The same apparatus can support elementary experiments and progressively more sophisticated investigations. Students can predict a physical result, generate or observe a sound, measure it, and compare the experimental data with their prediction. Most importantly, they can test acoustical principles in the actual spaces in which they make music.
+
+\end{document}
