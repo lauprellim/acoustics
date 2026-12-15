@@ -16,22 +16,6 @@ __pycache__/
 .ipynb_checkpoints/
 *.egg-info/
 
-# LaTeX compilation files
-*.aux
-*.log
-*.out
-*.toc
-*.lof
-*.lot
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.nav
-*.snm
-*.vrb
-
 # LyX backup files
 *.lyx~
 *.lyx#
