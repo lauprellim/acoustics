@@ -1,0 +1,5 @@
+Collector: acoustics-00
+Duration:  1800.0 seconds
+Interval:  5.0 seconds
+Output:    clock-baseline-001.csv
+Finished: 360 observations.
