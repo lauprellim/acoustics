@@ -1,0 +1,18 @@
+# PHYS 170 collector: explicitly requested packages (not a full OS snapshot)
+emacs-nox
+tree
+git
+htop
+curl
+wget
+openssh-server
+rsync
+alsa-utils
+sox
+libsox-fmt-all
+libportaudio2
+libsndfile1
+python3-venv
+python3-numpy
+python3-soundfile
+chrony
