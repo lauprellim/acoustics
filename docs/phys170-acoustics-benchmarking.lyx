@@ -1,0 +1,3496 @@
+#LyX file created by tex2lyx 2.5
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin /Users/millerp3/Desktop/projects/acoustics/docs/
+\textclass article
+\begin_preamble
+
+
+\usepackage{array}
+\usepackage{url}
+
+
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\setlength{\parskip}{5pt}
+\setlength{\LTpre}{5pt}
+\setlength{\LTpost}{5pt}
+\setlist{itemsep=2pt,topsep=4pt}
+\renewcommand{\arraystretch}{1.18}
+\urlstyle{same}
+
+\title{Benchmarking Introductory Acoustics Curricula\\[4pt]
+\large Background research for PHYS 170: Acoustics, Spring 2027}
+\author{Curriculum planning memorandum}
+\date{December 17, 2026}
+
+
+\end_preamble
+\use_default_options false
+\begin_modules
+enumitem
+\end_modules
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding utf8
+\fontencoding T1
+\font_roman "lmodern" "default"
+\font_sans "default" "default"
+\font_typewriter "lmodern" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype true
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 11
+\spacing single
+\use_hyperref true
+\pdf_bookmarks 0
+\pdf_bookmarksnumbered 0
+\pdf_bookmarksopen 0
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks 0
+\pdf_pdfborder 0
+\pdf_colorlinks 0
+\pdf_backref false
+\pdf_pdfusetitle 0
+\papersize letter
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 0
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\crossref_package prettyref
+\use_minted 0
+\use_lineno false
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation 0pt
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+maketitle
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Abstract
+This memorandum benchmarks the proposed Duquesne University PHYS 170 course against publicly available introductory acoustics and physics-of-music courses. Nineteen external institutions are represented by syllabi, laboratory schedules, or official course descriptions. The common curricular foundation closely matches the proposed sequence through Chapters 1–9 of Rossing, Moore, and Wheeler's 
+\emph on
+The Science of Sound
+\emph default
+, third edition. Institutions differ more substantially in their treatment of applications and assessment. A laboratory-centered course with individual analytical reports, a midterm assessment, and a culminating investigation of room acoustics is a defensible adaptation of the surveyed models. Recommendations from physics education research support explicit attention to experimental reasoning, measurement limitations, and interpretation of data. 
+\end_layout
+
+\begin_layout Section
+Purpose and method
+\end_layout
+
+\begin_layout Standard
+The comparison was undertaken to guide the curricular decisions for the Spring 2027 offering of PHYS 170 at Duquesne University. The chief questions were whether the planned foundational content is consistent with introductory courses elsewhere, what applications deserve space in the second half of the semester, and how experimental work should be assessed.
+\end_layout
+
+\begin_layout Standard
+The search emphasized undergraduate courses suitable for musicians or non-physics majors, deliberately excluding advanced engineering acoustics courses requiring calculus or differential equations. Sources were selected for relevance and public availability, with particular attention to documents that provide topic sequences, laboratory schedules, or grading arrangements. The list includes historical as well as recent syllabi; an official catalog description establishes course scope but not necessarily its detailed implementation.
+\end_layout
+
+\begin_layout Standard
+This is a qualitative benchmark, not a representative sample of all institutions or a longitudinal study. In particular, topic prevalence is expressed descriptively rather than numerically. The references include direct links to the original sources consulted in December 2026. Some institutions offer separate, additional laboratory credits, whereas PHYS 170 must integrate lectures and experiments within its two weekly class meetings.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Newpage clearpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+External curricular benchmarks
+\end_layout
+
+\begin_layout Subsection
+Syllabi and detailed instructional models
+\end_layout
+
+\begin_layout Standard
+
+\size small
+
+\begin_inset Tabular 
+<lyxtabular version="3" rows="14" columns="2">
+<features booktabs="true" islongtable="true" tabularwidth="0pt">
+<column alignment="none" valignment="top" special="@{}P{0.25\textwidth}">
+<column alignment="none" valignment="top" special="P{0.66\textwidth}@{}">
+<row endfirsthead="true">
+<cell alignment="none" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\series bold
+Institution and course
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\series bold
+Content and pedagogical approach
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row endhead="true">
+<cell alignment="none" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\series bold
+Institution and course
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\series bold
+Content and pedagogical approach (continued)
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Iowa State University
+\begin_inset Newline newline
+\end_inset
+
+PHYS 198 (Fall 2003) 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Physics of Music. Uses Rossing, Moore, and Wheeler; proceeds through physical fundamentals (Chs. 1–4), hearing and musical perception (Chs. 5–9), instruments (Chs. 10–15), then auditoriums and noise. Approximately eight labs. An especially close historical match to the proposed Duquesne sequence. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "iowa"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Duke University
+\begin_inset Newline newline
+\end_inset
+
+PHYS 136 / MUS 126 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Acoustics and Music. Uses the same Rossing edition, alongside a supplementary text. Covers hearing, instruments, rooms, recording and synthesis. Written reports on live performances and an individual research paper supplement examinations. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "duke"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+University of Pittsburgh
+\begin_inset Newline newline
+\end_inset
+
+PHYS 0082 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Science of Musical Sounds. Archival syllabus covers basic wave physics, spectra, nonlinear effects, instruments and voice, tuning, acoustical environments, microphones, loudspeakers and electronic/digital music. Ends with small-group projects. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "pitt"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+University of North Texas
+\begin_inset Newline newline
+\end_inset
+
+PHYS 1270 (2025) 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Science and Technology of Musical Sound. Separate laboratory component with a substantial sequence addressing oscillators, modes, loudness, reverberation, strings, tubes, voice, and synthesis. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "unt,untlab"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+University of Maryland
+\begin_inset Newline newline
+\end_inset
+
+PHYS 102/103 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Physics of Music with an accompanying optional laboratory. Topics include sound production and reception, electronic reproduction and auditorium acoustics; labs include sound speed, wave shape, standing waves, Fourier analysis and synthesis, and psychoacoustics. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "umd,umdlab"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Southern Methodist University
+\begin_inset Newline newline
+\end_inset
+
+PHYS 1320 (Fall 2026) 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Musical Acoustics. Combines acoustic and psychoacoustic principles with instrument demonstrations, tuning, room acoustics, laboratory exercises, and a project. Publicly accessible pre-lab and lab documents are especially useful resources. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "smu,smulabs"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Northern Michigan University
+\begin_inset Newline newline
+\end_inset
+
+PH 102 (Spring 2025) 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Physics of Sound and Music. Broad survey including measurement instrumentation, spectra, localization, recording, digital audio, room acoustics, voice and instrumental families. Laboratory work is integrated into the scheduled course. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "nmu"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Northwestern University
+\begin_inset Newline newline
+\end_inset
+
+GEN MUS 176 (Spring 2026) 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Physics of Sound. Music-centered survey with interactive demonstrations, listening, worksheets, tuning and harmony, instruments, psychoacoustics, rooms, and a choice of research or creative final project. No advanced mathematical prerequisite. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "northwestern"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Lehman College (CUNY)
+\begin_inset Newline newline
+\end_inset
+
+PHY 141 (Spring 2026) 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Physics of Sound and Music. Emphasizes mechanics, periodic motion, pressure waves, superposition, standing waves, decibels and pitch. Four substantial group labs and a final examination; no midterm in the published grading scheme. Open lab manual available. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "lehman,lehmanlab"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Point Loma Nazarene University
+\begin_inset Newline newline
+\end_inset
+
+PHY 1034/L (Spring 2026) 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Physics of Sound and Music. Explicit learning outcomes for prediction, quantitative reasoning, reading graphical representations, and data interpretation. Small-group experiments with individual submissions. Separate lab credits. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "plnu"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Snow College
+\begin_inset Newline newline
+\end_inset
+
+PHYS 1750 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Science of Sound and Music. Intended for music majors but open to other students. Emphasizes wave phenomena, sound perception, instruments and tuning across cultures, measurement and simulation. Rossing is one of the recommended texts. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "snow"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Uppsala University
+\begin_inset Newline newline
+\end_inset
+
+1FA301 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Physics of Music. Bachelor's-level introduction covering waves, sound production in instrument families and the voice, scales, harmony and dissonance. Includes laboratory exercises and a study visit, assessed alongside a final written examination. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "uppsala"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\size normal
+
+\end_layout
+
+\begin_layout Subsection
+Additional official course descriptions
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+
+\size small
+
+\begin_inset Tabular 
+<lyxtabular version="3" rows="9" columns="2">
+<features booktabs="true" islongtable="true" tabularwidth="0pt">
+<column alignment="none" valignment="top" special="@{}P{0.25\textwidth}">
+<column alignment="none" valignment="top" special="P{0.66\textwidth}@{}">
+<row endfirsthead="true">
+<cell alignment="none" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\series bold
+Institution and course
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\series bold
+Distinctive emphasis
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row endhead="true">
+<cell alignment="none" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\series bold
+Institution and course
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\series bold
+Distinctive emphasis (continued)
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+University of Illinois Urbana-Champaign, MUS 209 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Acoustics for Musicians. Acoustic measurement, physical and perceptual properties of sound, rooms, and practical applications in music and creative audio. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "illinois"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Hofstra University, PHYS 6 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Acoustics, Music and Speech. Production, propagation, perception, musical instruments, voice, sound reproduction, buildings and noise. Two hours of lecture and two of laboratory. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "hofstra"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Queensborough Community College, PH 140 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Acoustics: The Physics of Sound. Music production-oriented course including Fourier analysis, electroacoustic devices, rooms and scientific laboratory reports. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "qcc"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Bennington College, PHY 2278 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Physics of Sound. Lecture/discussion and hands-on laboratory, culminating in an investigation designed by students. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "bennington"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Berklee College of Music, LMSC 208 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Music Acoustics. Sound waves, vibration, rooms, sound level measurement, hearing and tuning, explicitly directed toward the needs of practicing musicians. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "berklee"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+New York University, MPATE-UE 1035 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Musical Acoustics. Musical sound production, propagation, electronic reproduction and psychoacoustics. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "nyu"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+University of Oregon, PHYS 152 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Physics of Sound and Music. Wave physics, hearing, instruments, scales, auditorium acoustics, and storage/reproduction of sound. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "oregon"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\size normal
+
+\end_layout
+
+\begin_layout Section
+Curricular patterns
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+The first nine chapters of Rossing, Moore, and Wheeler 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "rossing"
+literal "false"
+
+\end_inset
+
+ provide a coherent foundation. The Iowa State sequence is especially persuasive corroboration: its first two units follow precisely the same division between physical principles and musical perception that informs our current plan. Duke also uses the same text, while Snow College includes it among the suggested resources. Other courses adopt different texts but converge on much of the same content.
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+
+\begin_inset Tabular 
+<lyxtabular version="3" rows="5" columns="2">
+<features booktabs="true" tabularvalignment="middle" tabularwidth="100text%">
+<column alignment="none" valignment="top" special="@{}P{0.27\textwidth}">
+<column alignment="none" valignment="top" special="Y@{}">
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+
+\series bold
+Qualitative prevalence
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+
+\series bold
+Topics
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+Foundational 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+Vibrations and wave motion; frequency, amplitude, and wavelength; interference and superposition; resonance and standing waves; pressure, intensity, and decibels; hearing; harmonics, spectra, and timbre. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+Very common applications 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+Acoustic musical instruments; musical scales and temperament; room and auditorium acoustics. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+Common or recurring extensions 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+Human voice and speech; microphones and loudspeakers; recording, synthesis, and digital audio. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+Variable emphasis 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+Environmental noise; extensive analog electronic circuit analysis; detailed instrument-family surveys; specialized applications. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+There is substantial latitude in the applications that follow the foundational material. Traditional instrument acoustics, electroacoustics, digital representation, and built environments are all well represented. A significant unit on circuit analysis is not indispensable to an introductory acoustics course for musicians; it is better suited to a course with a stronger electronics or music-production emphasis. Basic transduction can be introduced without developing extensive circuit theory.
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+Room acoustics is an especially strong candidate for the concluding unit. The topic integrates propagation, reflection, interference, resonance, attenuation, and spectra. Berklee Online's more specialized course on acoustics includes material on impulse responses, reverberation, absorption, room modes, and measurements in a theater 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "berkleeonline"
+literal "false"
+
+\end_inset
+
+. Its scope is more advanced and extended than the planned PHYS 170 unit, but it is an excellent source of ideas.
+\end_layout
+
+\begin_layout Section
+Assessment benchmarks
+\end_layout
+
+\begin_layout Subsection
+External courses
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+
+\size small
+
+\begin_inset Tabular 
+<lyxtabular version="3" rows="8" columns="4">
+<features booktabs="true" tabularvalignment="middle" tabularwidth="100text%">
+<column alignment="none" valignment="top" special="@{}P{0.27\textwidth}">
+<column alignment="none" valignment="top" special="P{0.12\textwidth}">
+<column alignment="none" valignment="top" special="P{0.13\textwidth}">
+<column alignment="none" valignment="top" special="Y@{}">
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\series bold
+Institution
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\series bold
+Exams
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\series bold
+Labs
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\series bold
+Other assessment
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Iowa State (2003) 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "iowa"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+65% 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+20% 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+15% homework and quizzes 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Duke 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "duke"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+40% 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+– 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+40% research paper; 20% homework and performance reports 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Pittsburgh 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "pitt"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+63% 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+– 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+15% final project; 22% homework and participation 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+North Texas (Fall 2025) 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "unt"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+50% 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+25% 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+15% homework; 10% attendance/quizzes 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Point Loma (Spring 2026) 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "plnu"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+50% 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+25% 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+22% homework; 3% preparation 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Lehman (Spring 2026) 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "lehman"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+40% 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+60% 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+No other graded category listed 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Uppsala 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "uppsala"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+3 of 5 credits 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+2 of 5 credits 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+The laboratory component includes a study visit 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\size normal
+
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+The range is considerable. Examination-heavy courses coexist with laboratory- or project-centered models. Uppsala apportions credits to assessment components rather than publishing percentages for a final numerical grade; the ratios should not be treated as directly equivalent to US grading weights.
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+Lehman College is a clear example of a course without a midterm: four group laboratory assessments constitute 60% of the grade, and a comprehensive final constitutes 40%. However, conventional in-term examinations remain common in the detailed syllabi surveyed. This evidence does not establish a chronological trend away from examinations.
+\end_layout
+
+\begin_layout Subsection
+Local precedents at Duquesne
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+The two previous PHYS 170 syllabi provide useful internal benchmarks. 
+\end_layout
+
+\begin_layout Itemize
+
+\size normal
+McMaster (Spring 2025): homework 36%, laboratories/worksheets 24%, three midterms 30%, and a final examination 10%. The latter part of the course emphasized electronics and audio technology. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "mcmaster"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\size normal
+Jones (Spring 2026): homework 30%, in-class activities 25%, journal 15%, course project 15%, midterm 7.5%, and final examination 7.5%. The course included environmental sound, instrument acoustics, and student-selected topics. 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "jones"
+literal "false"
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Subsection
+Decision for Spring 2027
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+Following the external benchmarking, the instructor has decided to restore a 
+\series bold
+midterm assessment
+\series default
+. Weekly experimental reports remain central, but the midterm will give students and the instructor an independent measure of conceptual understanding and quantitative reasoning.
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+A suitable approach would be an assessment during the week of February 23, covering the foundational material in Chapters 1–6. This is a recommendation, not a finalized calendar entry or grading policy. A shorter in-class assessment could preserve some of the time for Chapter 7, while a full-period examination would require rescheduling the pitch-and-timbre laboratory. The exact duration, content, weight, and relationship to any final examination should be established in subsequent curriculum planning and checked against departmental requirements.
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+A data-oriented examination could include several kinds of tasks: reading a waveform or spectrum, calculating frequency or wavelength, reasoning about a vibrating system, interpreting a decibel difference, and explaining why an observation may differ from a theoretical prediction. This would assess individual learning without abandoning the experimental character of the course.
+\end_layout
+
+\begin_layout Section
+Laboratory practice and educational research
+\end_layout
+
+\begin_layout Subsection
+A representative laboratory sequence
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+The University of North Texas's Spring 2025 schedule provides a concrete comparison 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "untlab"
+literal "false"
+
+\end_inset
+
+. Its ten experiments address (in sequence): 
+\end_layout
+
+\begin_layout Enumerate
+
+\size normal
+
+\begin_inset Argument 1
+status collapsed
+
+
+\begin_layout Standard
+
+\size normal
+label=
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+arabic*
+\end_layout
+
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+Basic properties of sound waves. 
+\end_layout
+
+\begin_layout Enumerate
+
+\size normal
+Simple harmonic motion. 
+\end_layout
+
+\begin_layout Enumerate
+
+\size normal
+Modes of vibration. 
+\end_layout
+
+\begin_layout Enumerate
+
+\size normal
+Loudness, frequency, and hearing. 
+\end_layout
+
+\begin_layout Enumerate
+
+\size normal
+Reverberation time. 
+\end_layout
+
+\begin_layout Enumerate
+
+\size normal
+Strings. 
+\end_layout
+
+\begin_layout Enumerate
+
+\size normal
+Pipes and air columns. 
+\end_layout
+
+\begin_layout Enumerate
+
+\size normal
+Complex vibrations. 
+\end_layout
+
+\begin_layout Enumerate
+
+\size normal
+The human voice. 
+\end_layout
+
+\begin_layout Enumerate
+
+\size normal
+Synthesis, computers, and MIDI. 
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+The course explicitly incorporates preparatory quizzes, laboratory activities, and follow-up assignments. The separate lab schedule permits more dedicated experimental time than is available in PHYS 170.
+\end_layout
+
+\begin_layout Subsection
+Active learning
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+Freeman and colleagues' meta-analysis of 225 undergraduate STEM studies found improvements in performance and a reduction in failure rates in courses using active learning rather than traditional lecturing. Average failure rates were 21.8% under active learning and 33.8% under traditional lecturing 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "freeman"
+literal "false"
+
+\end_inset
+
+. This research concerns STEM education broadly, not acoustics specifically, and does not directly establish the effectiveness of any particular PHYS 170 assessment design.
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+A practical implication is to incorporate prediction, discussion, and interpretation into Tuesday sessions as well as into Thursday laboratories.
+\end_layout
+
+\begin_layout Subsection
+Experimental reasoning, not only verification
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+Holmes and Wieman argue that introductory physics laboratories are especially valuable when they cultivate experimental practices rather than merely repeat concepts already taught in lecture 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "holmes"
+literal "false"
+
+\end_inset
+
+. This is relevant to our proposed model. The difference can be illustrated by the following examples.
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+
+\begin_inset Tabular 
+<lyxtabular version="3" rows="4" columns="2">
+<features booktabs="true" tabularvalignment="middle" tabularwidth="100text%">
+<column alignment="none" valignment="top" special="@{}Y">
+<column alignment="none" valignment="top" special="Y@{}">
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+
+\series bold
+Verification exercise
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+
+\series bold
+Investigation
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+Confirm the inverse-square law. 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+Investigate whether sound levels measured in different positions in our classroom follow the inverse-square law, and explain deviations. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+Identify the harmonic series. 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+Compare instruments with different spectral patterns and propose physical explanations for the differences. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+Calculate reverberation time. 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size normal
+Compare the decay characteristics of two spaces, taking measurement conditions and limitations into account. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+The American Association of Physics Teachers' laboratory guidelines 
+\begin_inset CommandInset citation
+LatexCommand cite
+after ""
+key "aapt"
+literal "false"
+
+\end_inset
+
+ encourage explicitly teaching how to develop and test physical models, design experiments, use instrumentation, analyze and visualize data, characterize measurement uncertainty, and communicate evidence-based conclusions. These are appropriate learning goals even when the mathematical treatment is necessarily elementary.
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+
+\begin_inset Newpage clearpage
+\end_inset
+
+
+\size default
+
+\end_layout
+
+\begin_layout Section
+Implications for PHYS 170
+\end_layout
+
+\begin_layout Subsection
+Content and sequence
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+The latest working calendar preserves the textbook sequence through Chapter 9. It is prudent to retain that structure for the first offering of the course. In particular, the convergence between this sequence and those found in comparable courses argues against a wholesale redesign.
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+
+\size small
+
+\begin_inset Tabular 
+<lyxtabular version="3" rows="17" columns="2">
+<features booktabs="true" tabularvalignment="middle" tabularwidth="100text%">
+<column alignment="none" valignment="top" special="@{}P{0.22\textwidth}">
+<column alignment="none" valignment="top" special="Y@{}">
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\series bold
+Dates
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+
+\series bold
+Current working content and recommendations
+\series default
+ 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+January 7 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" topline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Introduction and orientation. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+January 12–14 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Ch. 1: Nature of sound. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+January 19–21 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Ch. 2: Vibrating systems. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+January 26–28 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Ch. 3: Wave propagation. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+February 2–4 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Ch. 4: Resonance. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+February 9–11 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Ch. 5: Hearing and psychoacoustics. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+February 16–18 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Ch. 6: Sound pressure, power, loudness; incorporate environmental sound as an application. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+February 23–25 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Ch. 7: Pitch and timbre, with midterm assessment restored during this week; timing of lecture and lab to be resolved. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+March 9 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Ch. 8: Combination tones; combined lecture and short experiment. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+March 16–18 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Ch. 9: Scales and temperament. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+March 23 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Comparative acoustics of instruments and the human voice. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+April 1 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Microphones, loudspeakers, and electroacoustic transduction. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+April 6–8 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Digital audio: sampling, quantization, aliasing, and a laboratory. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+April 13–15 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Room acoustics: reflections, absorption, reverberation and an in-class measurement investigation. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+April 20–22 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+No in-person classes; proposed independent analysis of measured acoustic data. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+April 27 
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="none" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Standard
+
+\size small
+Culminating discussion of findings and course synthesis. 
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\size normal
+
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+The March and April suggestions remain provisional. In particular, the final room-acoustics investigation depends on availability of suitable instrumentation and access to measurement spaces (potentially a recording studio). A final exam, if retained, should be scheduled separately from the last instructional meeting according to the applicable academic calendar.
+\end_layout
+
+\begin_layout Subsection
+Learning design
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+The distinctive contribution of PHYS 170 can be its repeated emphasis on authentic measurement. The intended Tuesday–Thursday cycle consists of conceptual instruction and preparation, collective experimental work, followed by individual analysis and a short written report. Class-generated WAV recordings can be distributed through Canvas, with an accessible browser-based toolkit for analysis.
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+The following design principles are recommended: 
+\end_layout
+
+\begin_layout Itemize
+
+\size normal
+Introduce waveform and frequency-spectrum interpretation early, revisiting spectral interpretation during the formal instruction on pitch and timbre. A mathematical derivation of the Fourier transform is not required. 
+\end_layout
+
+\begin_layout Itemize
+
+\size normal
+Embed the necessary algebra, scientific notation, proportions, logarithms, and units in meaningful calculations. Include elementary trigonometric concepts where helpful. 
+\end_layout
+
+\begin_layout Itemize
+
+\size normal
+Increase independence gradually: guided experiments in January; testing predictions in February; comparative investigations in March; a more independent analysis project in April. 
+\end_layout
+
+\begin_layout Itemize
+
+\size normal
+Make reports individually accountable: a shared recording may legitimately yield different individual analyses, explanations, and conclusions. Include some questions that require interpretation rather than only plotting. 
+\end_layout
+
+\begin_layout Itemize
+
+\size normal
+Discuss repeatability, uncertainty, and limitations of instrumentation. Uncalibrated digital amplitudes must not be reported as absolute sound pressure levels; calibration or explicit relative measurements are necessary. 
+\end_layout
+
+\begin_layout Itemize
+
+\size normal
+Use the midterm to assess individual conceptual and quantitative competencies, while retaining experiments as the main opportunity to learn and practice scientific investigation. 
+\end_layout
+
+\begin_layout Section
+Conclusion
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+The benchmark supports the overall direction of the proposed course. Its foundational content is conventional and appropriate to introductory musical acoustics. Its applications in instrumentation, digital audio, and room acoustics are well grounded in comparable curricula. Its distinguishing pedagogical feature is the integration of repeated prediction, measurement, analysis, interpretation, and scientific communication.
+\end_layout
+
+\begin_layout Standard
+
+\size normal
+Restoring a midterm represents a reasonable balance between continuous experimental assessment and an independent check on foundational knowledge. The next stage of development should be the detailed design of learning outcomes, laboratory exercises, individual reports, and assessment rubrics.
+\end_layout
+
+\begin_deeper
+\begin_layout Standard
+
+\size normal
+
+\size small
+
+\end_layout
+
+\end_deeper
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "rossing"
+literal "false"
+
+\end_inset
+
+ Rossing, T. D., Moore, F. R., and Wheeler, P. A. 
+\emph on
+The Science of Sound
+\emph default
+. 3rd ed. Addison-Wesley, 2002.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "iowa"
+literal "false"
+
+\end_inset
+
+ Iowa State University. PHYS 198, 
+\emph on
+Physics of Music
+\emph default
+, Fall 2003. Historical syllabus hosted at Columbia University. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Syllabus"
+target "https://www.nevis.columbia.edu/~ncgrau/teaching/isu/PhysicsOfMusic/syllabus.htm"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "duke"
+literal "false"
+
+\end_inset
+
+ Duke University. PHYS 136 / MUS 126, 
+\emph on
+Acoustics and Music
+\emph default
+. Faculty course synopsis. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Course synopsis"
+target "https://webhome.phy.duke.edu/~dtl/136126/synopsis.html"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "pitt"
+literal "false"
+
+\end_inset
+
+ University of Pittsburgh. PHYS 0082, 
+\emph on
+Science of Musical Sounds
+\emph default
+. Archived syllabus. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Syllabus (PDF)"
+target "https://www.physicsandastronomy.pitt.edu/sites/default/files/syllabi-files-2018/syllabus_broccio-PHYS0082.pdf"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "unt"
+literal "false"
+
+\end_inset
+
+ University of North Texas. PHYS 1270.001, 
+\emph on
+Science and Technology of Musical Sound
+\emph default
+, Fall 2025, Reiko L. Zrnic. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Syllabus (PDF)"
+target "https://s3.amazonaws.com/mirror.facultyinfo.unt.edu/rl0003\%2Fschteach\%2F1270Fl25\%20Syllabys-1.pdf"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "untlab"
+literal "false"
+
+\end_inset
+
+ University of North Texas. PHYS 1270, 
+\emph on
+Musical Acoustics Lab
+\emph default
+, Spring 2025. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Laboratory syllabus (PDF)"
+target "https://s3.amazonaws.com/mirror.facultyinfo.unt.edu/mra0137\%2Fschteach\%2F1270SyllabusSpring25-1.pdf"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "umd"
+literal "false"
+
+\end_inset
+
+ University of Maryland. PHYS 102, 
+\emph on
+Physics of Music
+\emph default
+. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Course description and syllabus archive"
+target "https://www.umdphysics.umd.edu/academics/courses/physics-102-physics-of-music.html"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "umdlab"
+literal "false"
+
+\end_inset
+
+ University of Maryland. PHYS 103, 
+\emph on
+Physics of Music Laboratory
+\emph default
+. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Laboratory description and syllabus archive"
+target "https://www.umdphysics.umd.edu/academics/courses/physics-103-physics-of-music-laboratory.html"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "smu"
+literal "false"
+
+\end_inset
+
+ Southern Methodist University. PHYS 1320 / 3320, 
+\emph on
+Musical Acoustics
+\emph default
+, Fall 2026. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Course website"
+target "https://www.physics.smu.edu/~olness/www/26fall1320/index.html"
+literal "false"
+
+\end_inset
+
+; 
+\begin_inset CommandInset href
+LatexCommand href
+name "course schedule (PDF)"
+target "https://www.physics.smu.edu/~olness/www/26fall1320/schedule.pdf"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "smulabs"
+literal "false"
+
+\end_inset
+
+ Southern Methodist University. PHYS 1320 / 3320 laboratory and pre-laboratory materials, Fall 2026. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Public laboratory materials"
+target "https://www.physics.smu.edu/~olness/www/26fall1320/lab/"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "nmu"
+literal "false"
+
+\end_inset
+
+ Northern Michigan University. PH 102, 
+\emph on
+The Physics of Sound and Music
+\emph default
+, Spring 2025. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Syllabus (PDF)"
+target "https://physics.nmu.edu/~pmengyan/nmuwebpage_files/courses/syllabus/Syllabus-102-W25.pdf"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "northwestern"
+literal "false"
+
+\end_inset
+
+ Northwestern University. GEN MUS 176-0-1, 
+\emph on
+Physics of Sound
+\emph default
+, Spring 2026. Jack Hamill. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Class description"
+target "https://class-descriptions.northwestern.edu/5020/MUSIC/GEN_MUS/31960"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "lehman"
+literal "false"
+
+\end_inset
+
+ Lehman College (CUNY). PHY 141, 
+\emph on
+Physics of Sound & Music
+\emph default
+, Spring 2026. Luis Anchordoqui. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Syllabus (PDF)"
+target "https://www.lehman.edu/faculty/anchordoqui/files/syllabus141.pdf"
+literal "false"
+
+\end_inset
+
+; 
+\begin_inset CommandInset href
+LatexCommand href
+name "course website"
+target "https://www.lehman.cuny.edu/faculty/anchordoqui/141.html"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "lehmanlab"
+literal "false"
+
+\end_inset
+
+ Lehman College (CUNY). PHY 141, 
+\emph on
+Physics of Sound & Music: Lab Manual
+\emph default
+. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Laboratory manual (PDF)"
+target "https://www.lehman.cuny.edu/faculty/anchordoqui/files/141_lab_manual.pdf"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "plnu"
+literal "false"
+
+\end_inset
+
+ Point Loma Nazarene University. PHY 1034/L, 
+\emph on
+The Physics of Sound and Music
+\emph default
+, Spring 2026. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Syllabus (PDF)"
+target "https://assessment.pointloma.edu/wp-content/uploads/2026/02/PHY_1034_The_Physics_of_Sound_and_Music.pdf"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "snow"
+literal "false"
+
+\end_inset
+
+ Snow College. PHYS 1750, 
+\emph on
+The Science of Sound and Music
+\emph default
+. Institutional course syllabus. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Syllabus"
+target "https://snow.edu/academics/science_math/math/syllabus.html?q=4676"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "uppsala"
+literal "false"
+
+\end_inset
+
+ Uppsala University. 1FA301, 
+\emph on
+The Physics of Music
+\emph default
+. Bachelor's-level syllabus finalized August 30, 2018. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Syllabus"
+target "https://www.uu.se/en/study/syllabus?query=39706"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "illinois"
+literal "false"
+
+\end_inset
+
+ University of Illinois Urbana-Champaign. MUS 209, 
+\emph on
+Acoustics for Musicians
+\emph default
+. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Course description"
+target "https://informatics.ischool.illinois.edu/courses/mus-209-acoustics-for-musicians/"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "hofstra"
+literal "false"
+
+\end_inset
+
+ Hofstra University. PHYS 6, 
+\emph on
+Acoustics, Music and Speech
+\emph default
+. 2026–2027 undergraduate bulletin. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Course description"
+target "https://www.hofstra.edu/forms/forms_coursedescriptionform.cfm?course=PHYS\&coursenum=006"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "qcc"
+literal "false"
+
+\end_inset
+
+ Queensborough Community College (CUNY). PH 140, 
+\emph on
+Acoustics: The Physics of Sound
+\emph default
+. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Institutional syllabus"
+target "https://www.qcc.cuny.edu/physics/syllabi/ph140.html"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "bennington"
+literal "false"
+
+\end_inset
+
+ Bennington College. PHY 2278.02, 
+\emph on
+The Physics of Sound
+\emph default
+, Spring 2026. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Course description"
+target "https://www.bennington.edu/curriculum/course/spring-2026/physics-of-sound"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "berklee"
+literal "false"
+
+\end_inset
+
+ Berklee College of Music. LMSC-208, 
+\emph on
+Music Acoustics
+\emph default
+. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Course description"
+target "https://college.berklee.edu/music-acoustics"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "nyu"
+literal "false"
+
+\end_inset
+
+ New York University. MPATE-UE 1035, 
+\emph on
+Musical Acoustics
+\emph default
+. Undergraduate bulletin. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Course descriptions"
+target "https://bulletins.nyu.edu/undergraduate/culture-education-human-development/courses/mpate-ue/"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "oregon"
+literal "false"
+
+\end_inset
+
+ University of Oregon. PHYS 152, 
+\emph on
+Physics of Sound and Music
+\emph default
+. Academic catalog. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Physics course descriptions"
+target "https://uoregon-public.courseleaf.com/courses/crs-phys/"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "berkleeonline"
+literal "false"
+
+\end_inset
+
+ Berklee Online. OLMSC-215, 
+\emph on
+Acoustics
+\emph default
+. Eric Reuter. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Detailed twelve-week course outline"
+target "https://online.berklee.edu/courses/acoustics"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "mcmaster"
+literal "false"
+
+\end_inset
+
+ McMaster, M. Duquesne University. PHYS 170, 
+\emph on
+Acoustics
+\emph default
+, Spring 2025. Instructor syllabus supplied for internal curricular planning. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Archived copy (PDF)"
+target "https://chatgpt.com/library?file_id=libfile_8639a020f788819189b13bc53ca7323a\&account_id=personal"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "jones"
+literal "false"
+
+\end_inset
+
+ Jones, D. Duquesne University. PHYS 170, 
+\emph on
+Acoustics
+\emph default
+, Spring 2026. Instructor syllabus supplied for internal curricular planning. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Archived copy (PDF)"
+target "https://chatgpt.com/library?file_id=libfile_166fa10c86288191a264e1fe21df0cd0\&account_id=personal"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "freeman"
+literal "false"
+
+\end_inset
+
+ Freeman, S., et al. (2014). Active learning increases student performance in science, engineering, and mathematics. 
+\emph on
+Proceedings of the National Academy of Sciences
+\emph default
+, 111(23), 8410–8415. 
+\begin_inset CommandInset href
+LatexCommand href
+name "doi:10.1073/pnas.1319030111"
+target "https://doi.org/10.1073/pnas.1319030111"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "holmes"
+literal "false"
+
+\end_inset
+
+ Holmes, N. G., and Wieman, C. E. (2018). Introductory physics labs: We can do better. 
+\emph on
+Physics Today
+\emph default
+, 71(1), 38–45. 
+\begin_inset CommandInset href
+LatexCommand href
+name "doi:10.1063/PT.3.3816"
+target "https://doi.org/10.1063/PT.3.3816"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Bibliography
+
+\size small
+
+\begin_inset CommandInset bibitem
+LatexCommand bibitem
+label ""
+key "aapt"
+literal "false"
+
+\end_inset
+
+ American Association of Physics Teachers. (2014). 
+\emph on
+AAPT Recommendations for the Undergraduate Physics Laboratory Curriculum
+\emph default
+. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Report (PDF)"
+target "https://www.aapt.org/Resources/upload/LabGuidlinesDocument_EBendorsed_nov10.pdf"
+literal "false"
+
+\end_inset
+
+. 
+\end_layout
+
+\begin_layout Section*
+Additional instructional resources
+\end_layout
+
+\begin_layout Itemize
+
+\size normal
+Christine Aidala (2020), 
+\emph on
+Physics of Music
+\emph default
+, University of Milan: an enrichment course with freely accessible lecture materials and exercises. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Course website"
+target "https://public.websites.umich.edu/~caidala/UniMi/PhysicsOfMusic/"
+literal "false"
+
+\end_inset
+
+. 
+\end_layout
+
+\begin_layout Itemize
+
+\size normal
+Acoustical Society of America, 
+\emph on
+Explore Sound
+\emph default
+: demonstrations, simulations, and educator materials, many of which are intended for pre-college students but can be adapted to an introductory course. 
+\begin_inset CommandInset href
+LatexCommand href
+name "Educator resources"
+target "https://exploresound.org/educators/"
+literal "false"
+
+\end_inset
+
+. 
+\end_layout
+
+\begin_layout Itemize
+
+\size normal
+Several of the course websites and laboratory manuals listed in the bibliography (SMU, Maryland, North Texas, and Lehman) are useful starting points when developing original laboratory assignments. 
+\end_layout
+
+\end_body
+\end_document
