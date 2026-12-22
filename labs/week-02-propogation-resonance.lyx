@@ -1,0 +1,218 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+% Headers
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+
+\fancyhead[L]{PHYS 170: Acoustics}
+\fancyhead[R]{Spring 2027}
+\fancyfoot[C]{\thepage}
+
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Use the same header on the first page
+\fancypagestyle{plain}{}
+
+
+% Compact title block
+\usepackage{titling}
+
+\setlength{\droptitle}{-1em}
+
+\pretitle{\centering\LARGE\bfseries}
+\posttitle{\par\vspace{0.25em}}
+
+\predate{\centering\normalsize}
+\postdate{\par}
+
+
+% remove author block entirely
+\author{}
+\preauthor{}
+\postauthor{}
+
+% reduce title space
+\setlength{\headsep}{12pt}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children no
+\language english
+\language_package default
+\inputencoding auto-legacy
+\fontencoding auto
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize default
+\spacing single
+\use_hyperref true
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks true
+\pdf_pdfborder true
+\pdf_colorlinks true
+\pdf_backref false
+\pdf_pdfusetitle true
+\papersize default
+\use_geometry true
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification default
+\crossref_package refstyle
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\leftmargin 1in
+\topmargin 1.5in
+\rightmargin 1in
+\bottommargin 1.5in
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Week 2:
+ Wave Propagation and Resonance
+\end_layout
+
+\begin_layout Date
+Thursday,
+ 21 January 2026
+\end_layout
+
+\begin_layout Section*
+Objectives
+\end_layout
+
+\begin_layout Standard
+Investigate wave propagation,
+ reflection,
+ and standing waves in several physical systems.
+\end_layout
+
+\begin_layout Section*
+Materials
+\end_layout
+
+\begin_layout Standard
+Slinky,
+ ropes,
+ smartphone with phyphox,
+ measuring tape.
+\end_layout
+
+\begin_layout Section
+Wave Propogation
+\end_layout
+
+\begin_layout Standard
+Slinky thing
+\end_layout
+
+\begin_layout Section
+Impedance
+\end_layout
+
+\begin_layout Standard
+sdfsdf
+\end_layout
+
+\begin_layout Section
+Measuring speed of sound
+\end_layout
+
+\begin_layout Standard
+sdfsdf
+\end_layout
+
+\begin_layout Section
+Standing Waves
+\end_layout
+
+\begin_layout Section*
+Laboratory Report
+\end_layout
+
+\begin_layout Standard
+Due on .....submitted through Canvas
+\end_layout
+
+\end_body
+\end_document
