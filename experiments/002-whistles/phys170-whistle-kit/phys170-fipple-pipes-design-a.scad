@@ -27,13 +27,13 @@ edge_offset = 0.0; // [-0.40:0.05:0.40] This is the labium offset!
 
 /* [Head identification] */
 // Single letter or digit; use "" for an unmarked head.
-head_label = "D";
+head_label = "E";
 label_size = 8; // [4:0.5:10]
 engraving_depth = 0.40; // [0.3:0.1:1.0]
 
 /* [Slip fit] */
 // Actual male diameter. Tune independently of the tube socket.
-spigot_diameter = 16.25; // [15.80:0.05:16.50]
+spigot_diameter = 16.4; // [15.80:0.05:16.50] // originally 16.15 -- enlarged
 // Nominal diametral socket allowance over the original 16 mm reference.
 // Actual clearance = 16 + fit_clearance - spigot_diameter.
 fit_clearance = 0.35; // [0.15:0.05:0.70]
