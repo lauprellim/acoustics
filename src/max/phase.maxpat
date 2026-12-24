@@ -9,8 +9,19 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 129.0, 119.0, 987.0, 758.0 ],
+        "rect": [ 70.0, 100.0, 987.0, 758.0 ],
         "boxes": [
+            {
+                "box": {
+                    "id": "obj-9",
+                    "linecount": 4,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 13.0, 13.5, 150.0, 60.0 ],
+                    "text": "This patch demonstrates how phase affects spatial localization in a stereo field."
+                }
+            },
             {
                 "box": {
                     "id": "obj-55",
@@ -18,7 +29,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 503.0, 308.0, 192.0, 33.0 ],
+                    "patching_rect": [ 463.0, 329.0, 193.0, 33.0 ],
                     "text": "approximately 30 degree changes in stereo field"
                 }
             },
@@ -31,7 +42,7 @@
                     "maxclass": "scope~",
                     "numinlets": 2,
                     "numoutlets": 0,
-                    "patching_rect": [ 511.0, 437.5, 419.0, 119.0 ]
+                    "patching_rect": [ 471.0, 458.0, 419.0, 119.0 ]
                 }
             },
             {
@@ -41,7 +52,7 @@
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 67.0, 395.0, 81.0, 22.0 ],
+                    "patching_rect": [ 27.0, 416.0, 81.0, 22.0 ],
                     "text": "loadmess -60"
                 }
             },
@@ -52,7 +63,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 406.0, 524.0, 47.0, 22.0 ],
+                    "patching_rect": [ 366.0, 545.0, 47.0, 22.0 ],
                     "text": "pak i i"
                 }
             },
@@ -63,7 +74,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "int" ],
-                    "patching_rect": [ 434.0, 486.0, 29.5, 22.0 ],
+                    "patching_rect": [ 394.0, 507.0, 29.5, 22.0 ],
                     "text": "+ 5"
                 }
             },
@@ -74,7 +85,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "multichannelsignal" ],
-                    "patching_rect": [ 511.0, 410.0, 118.0, 22.0 ],
+                    "patching_rect": [ 471.0, 431.0, 118.0, 22.0 ],
                     "text": "mc.pack~ @chans 2"
                 }
             },
@@ -85,7 +96,7 @@
                     "numinlets": 6,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 406.0, 438.0, 97.0, 22.0 ],
+                    "patching_rect": [ 366.0, 459.0, 97.0, 22.0 ],
                     "text": "scale 0 12 0 127"
                 }
             },
@@ -97,7 +108,7 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 511.0, 564.0, 423.0, 65.0 ]
+                    "patching_rect": [ 471.0, 585.0, 423.0, 65.0 ]
                 }
             },
             {
@@ -107,7 +118,7 @@
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 354.0, 307.0, 144.0, 22.0 ],
+                    "patching_rect": [ 314.0, 328.0, 144.0, 22.0 ],
                     "text": "expr $f1 * acos(-1.) / 180."
                 }
             },
@@ -118,7 +129,7 @@
                     "numinlets": 6,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 354.0, 279.0, 121.0, 22.0 ],
+                    "patching_rect": [ 314.0, 300.0, 121.0, 22.0 ],
                     "text": "scale 0 12 -180. 180."
                 }
             },
@@ -130,7 +141,7 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 354.0, 240.0, 50.0, 22.0 ]
+                    "patching_rect": [ 314.0, 261.0, 50.0, 22.0 ]
                 }
             },
             {
@@ -140,7 +151,7 @@
                     "numinlets": 5,
                     "numoutlets": 4,
                     "outlettype": [ "int", "", "", "int" ],
-                    "patching_rect": [ 354.0, 214.0, 65.0, 22.0 ],
+                    "patching_rect": [ 314.0, 235.0, 65.0, 22.0 ],
                     "text": "counter 12"
                 }
             },
@@ -152,7 +163,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "int" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 288.0, 34.0, 24.0, 24.0 ]
+                    "patching_rect": [ 248.0, 9.0, 69.0, 69.0 ]
                 }
             },
             {
@@ -162,7 +173,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "bang" ],
-                    "patching_rect": [ 288.0, 72.0, 69.0, 22.0 ],
+                    "patching_rect": [ 248.0, 93.0, 69.0, 22.0 ],
                     "text": "metro 1250"
                 }
             },
@@ -175,7 +186,7 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 354.0, 343.0, 50.0, 22.0 ]
+                    "patching_rect": [ 314.0, 364.0, 50.0, 22.0 ]
                 }
             },
             {
@@ -185,7 +196,7 @@
                     "numinlets": 3,
                     "numoutlets": 2,
                     "outlettype": [ "signal", "signal" ],
-                    "patching_rect": [ 158.0, 374.0, 215.0, 22.0 ],
+                    "patching_rect": [ 118.0, 395.0, 215.0, 22.0 ],
                     "text": "pfft~ phasechange 512 4"
                 }
             },
@@ -195,7 +206,7 @@
                     "maxclass": "ezdac~",
                     "numinlets": 2,
                     "numoutlets": 0,
-                    "patching_rect": [ 158.0, 506.0, 45.0, 45.0 ]
+                    "patching_rect": [ 118.0, 527.0, 45.0, 45.0 ]
                 }
             },
             {
@@ -208,7 +219,7 @@
                     "orientation": 1,
                     "outlettype": [ "signal", "signal", "", "float", "list" ],
                     "parameter_enable": 1,
-                    "patching_rect": [ 158.0, 438.0, 195.0, 47.0 ],
+                    "patching_rect": [ 118.0, 459.0, 195.0, 47.0 ],
                     "saved_attribute_attributes": {
                         "valueof": {
                             "parameter_longname": "live.gain~",
@@ -230,7 +241,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "signal" ],
-                    "patching_rect": [ 166.0, 213.0, 141.0, 22.0 ],
+                    "patching_rect": [ 126.0, 234.0, 141.0, 22.0 ],
                     "text": "*~"
                 }
             },
@@ -241,7 +252,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "signal" ],
-                    "patching_rect": [ 166.0, 122.0, 66.0, 22.0 ],
+                    "patching_rect": [ 126.0, 143.0, 66.0, 22.0 ],
                     "text": "cycle~ 440"
                 }
             },
@@ -252,7 +263,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 288.0, 122.0, 155.0, 22.0 ],
+                    "patching_rect": [ 248.0, 143.0, 155.0, 22.0 ],
                     "text": "0, 0.9 4 0.4 4 0.4 1000 0 40"
                 }
             },
@@ -263,7 +274,7 @@
                     "numinlets": 2,
                     "numoutlets": 2,
                     "outlettype": [ "signal", "bang" ],
-                    "patching_rect": [ 288.0, 164.0, 34.0, 22.0 ],
+                    "patching_rect": [ 248.0, 185.0, 34.0, 22.0 ],
                     "text": "line~"
                 }
             }
@@ -278,7 +289,7 @@
             {
                 "patchline": {
                     "destination": [ "obj-13", 0 ],
-                    "midpoints": [ 297.5, 105.0, 463.30859375, 105.0, 463.30859375, 198.0, 363.5, 198.0 ],
+                    "midpoints": [ 257.5, 126.0, 423.30859375, 126.0, 423.30859375, 219.0, 323.5, 219.0 ],
                     "order": 0,
                     "source": [ "obj-10", 0 ]
                 }
@@ -312,7 +323,7 @@
             {
                 "patchline": {
                     "destination": [ "obj-26", 0 ],
-                    "midpoints": [ 363.5, 273.0, 714.6875, 273.0, 714.6875, 375.81640625, 415.5, 375.81640625 ],
+                    "midpoints": [ 323.5, 294.0, 674.6875, 294.0, 674.6875, 396.81640625, 375.5, 396.81640625 ],
                     "order": 0,
                     "source": [ "obj-16", 0 ]
                 }
