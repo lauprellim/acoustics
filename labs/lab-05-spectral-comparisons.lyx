@@ -5,43 +5,6 @@
 \save_transient_properties true
 \origin unavailable
 \textclass article
-\begin_preamble
-% Headers
-\usepackage{fancyhdr}
-
-\pagestyle{fancy}
-\fancyhf{}
-
-\fancyhead[L]{PHYS 170: Acoustics}
-\fancyhead[R]{Spring 2027}
-\fancyfoot[C]{\thepage}
-
-\renewcommand{\headrulewidth}{0.4pt}
-
-% Use the same header on the first page
-\fancypagestyle{plain}{}
-
-
-% Compact title block
-\usepackage{titling}
-
-\setlength{\droptitle}{-1em}
-
-\pretitle{\centering\LARGE\bfseries}
-\posttitle{\par\vspace{0.25em}}
-
-\predate{\centering\normalsize}
-\postdate{\par}
-
-
-% remove author block entirely
-\author{}
-\preauthor{}
-\postauthor{}
-
-% reduce title space
-\setlength{\headsep}{12pt}
-\end_preamble
 \use_default_options true
 \maintain_unincluded_children no
 \language english
@@ -67,8 +30,6 @@
 \output_sync 0
 \bibtex_command default
 \index_command default
-\float_placement class
-\float_alignment class
 \paperfontsize default
 \spacing single
 \use_hyperref true
@@ -148,13 +109,13 @@
 \begin_body
 
 \begin_layout Title
-Week 4:
- Perception of Sound
+Lab 5:
+ Spectral Comparisons & Harmonic Content
 \end_layout
 
 \begin_layout Date
 Thursday,
- 4 February 2026
+ 11 February 2026
 \end_layout
 
 \begin_layout Section*
@@ -162,10 +123,8 @@ Objectives
 \end_layout
 
 \begin_layout Standard
-Decibels,
- phons,
- equal-loudness contours,
- and environmental sound.
+Record several different instruments (and singers) singing the same pitch.
+ Compare their spectra.
 \end_layout
 
 \begin_layout Section*
@@ -173,49 +132,29 @@ Materials
 \end_layout
 
 \begin_layout Standard
-Audio system in room 109...
+Instruments,
+ recorders,
+ room 109
 \end_layout
 
 \begin_layout Section
-Review
+Record
 \end_layout
 
 \begin_layout Standard
-Interpreting equal-loudness contours,
- SPL,
- and phons
+Record the same pitch.
 \end_layout
 
 \begin_layout Section
-Simultaneous
+Compare
 \end_layout
 
 \begin_layout Standard
-Comparing sound levels measured simultaneously by different phones using phyphox and Pi Zeros
-\end_layout
-
-\begin_layout Section
-Attenuation
-\end_layout
-
-\begin_layout Standard
-Investigating sound attenuation at different distances from a loudspeaker using Pi Zeros
-\end_layout
-
-\begin_layout Section
-Guidelines
-\end_layout
-
-\begin_layout Standard
-Introducing competition guidelines and demonstrating the upload procedure
+How do the spectra compare?
 \end_layout
 
 \begin_layout Section*
 Laboratory Report
-\end_layout
-
-\begin_layout Standard
-Due on .....submitted through Canvas
 \end_layout
 
 \end_body

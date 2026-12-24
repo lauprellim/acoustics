@@ -5,43 +5,6 @@
 \save_transient_properties true
 \origin unavailable
 \textclass article
-\begin_preamble
-% Headers
-\usepackage{fancyhdr}
-
-\pagestyle{fancy}
-\fancyhf{}
-
-\fancyhead[L]{PHYS 170: Acoustics}
-\fancyhead[R]{Spring 2027}
-\fancyfoot[C]{\thepage}
-
-\renewcommand{\headrulewidth}{0.4pt}
-
-% Use the same header on the first page
-\fancypagestyle{plain}{}
-
-
-% Compact title block
-\usepackage{titling}
-
-\setlength{\droptitle}{-1em}
-
-\pretitle{\centering\LARGE\bfseries}
-\posttitle{\par\vspace{0.25em}}
-
-\predate{\centering\normalsize}
-\postdate{\par}
-
-
-% remove author block entirely
-\author{}
-\preauthor{}
-\postauthor{}
-
-% reduce title space
-\setlength{\headsep}{12pt}
-\end_preamble
 \use_default_options true
 \maintain_unincluded_children no
 \language english
@@ -67,8 +30,6 @@
 \output_sync 0
 \bibtex_command default
 \index_command default
-\float_placement class
-\float_alignment class
 \paperfontsize default
 \spacing single
 \use_hyperref true
@@ -148,13 +109,15 @@
 \begin_body
 
 \begin_layout Title
-Week 3:
- Perception of Sound
+Lab 6:
+ Beats,
+ Phase,
+ Ratios and Tuning
 \end_layout
 
 \begin_layout Date
 Thursday,
- 28 January 2026
+ 18 February 2026
 \end_layout
 
 \begin_layout Section*
@@ -162,10 +125,12 @@ Objectives
 \end_layout
 
 \begin_layout Standard
-Frequency discrimination,
- cents,
- logarithms,
- and human perception.
+Beats,
+ phase cancellation,
+ frequency ratios and tuning systems.
+ Generate and combine pairs of sinusoidal tones.
+ Tuning systems (Just,
+ pythagorean...)
 \end_layout
 
 \begin_layout Section*
@@ -173,31 +138,21 @@ Materials
 \end_layout
 
 \begin_layout Standard
-Audio system in room 109...
+Recorders and tone generators,
+ room 109.
+ Max/MSP patch(es)
 \end_layout
 
 \begin_layout Section
-Pitch discrimination
+Record
 \end_layout
 
 \begin_layout Standard
-Slinky thing
-\end_layout
-
-\begin_layout Section
-Spatial discrimination
-\end_layout
-
-\begin_layout Standard
-Max/MSP phase demonstration
+Create 
 \end_layout
 
 \begin_layout Section*
 Laboratory Report
-\end_layout
-
-\begin_layout Standard
-Due on .....submitted through Canvas
 \end_layout
 
 \end_body

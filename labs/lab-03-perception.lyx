@@ -5,6 +5,43 @@
 \save_transient_properties true
 \origin unavailable
 \textclass article
+\begin_preamble
+% Headers
+\usepackage{fancyhdr}
+
+\pagestyle{fancy}
+\fancyhf{}
+
+\fancyhead[L]{PHYS 170: Acoustics}
+\fancyhead[R]{Spring 2027}
+\fancyfoot[C]{\thepage}
+
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Use the same header on the first page
+\fancypagestyle{plain}{}
+
+
+% Compact title block
+\usepackage{titling}
+
+\setlength{\droptitle}{-1em}
+
+\pretitle{\centering\LARGE\bfseries}
+\posttitle{\par\vspace{0.25em}}
+
+\predate{\centering\normalsize}
+\postdate{\par}
+
+
+% remove author block entirely
+\author{}
+\preauthor{}
+\postauthor{}
+
+% reduce title space
+\setlength{\headsep}{12pt}
+\end_preamble
 \use_default_options true
 \maintain_unincluded_children no
 \language english
@@ -30,6 +67,8 @@
 \output_sync 0
 \bibtex_command default
 \index_command default
+\float_placement class
+\float_alignment class
 \paperfontsize default
 \spacing single
 \use_hyperref true
@@ -109,102 +148,56 @@
 \begin_body
 
 \begin_layout Title
-Week 5:
- Acoustic Campus Atlas
+Lab 3:
+ Perception of Sound
+\end_layout
+
+\begin_layout Date
+Thursday,
+ 28 January 2026
+\end_layout
+
+\begin_layout Section*
+Objectives
 \end_layout
 
 \begin_layout Standard
-With your partner,
- find a room or space on campus with the loudest ambient noise,
- and the least.
- You must:
+Frequency and loudness discrimination,
+ cents,
+ logarithms,
+ and human perception.
 \end_layout
 
-\begin_layout Enumerate
-Record 10 seconds of ambient sound;
-\end_layout
-
-\begin_layout Enumerate
-Do not deliberately introduce sounds into the environment;
-\end_layout
-
-\begin_layout Enumerate
-Hold the microphone stationary during recording;
-\end_layout
-
-\begin_layout Enumerate
-Document the building,
- room,
- date,
- time and relevant environmental conditions;
-\end_layout
-
-\begin_layout Enumerate
-Avoid recording any conversations or entering any restrictive or dangerous spaces.
+\begin_layout Section*
+Materials
 \end_layout
 
 \begin_layout Standard
-Upload the samples you think are the loudest and quietest to the server.
- You should only upload two samples in total.
- We may make a final measurement using the same dedicated instrument under comparable conditions.
+Audio system(s) in room 109...
+\end_layout
+
+\begin_layout Section
+Pitch discrimination
 \end_layout
 
 \begin_layout Standard
-For each of the two samples you upload to my server,
- you should prepare to provide the following information:
+critical bands
 \end_layout
 
-\begin_layout Enumerate
-Team identifier
-\end_layout
-
-\begin_layout Enumerate
-Building and room number
-\end_layout
-
-\begin_layout Enumerate
-Recording timestamp
-\end_layout
-
-\begin_layout Enumerate
-Recording device and model
-\end_layout
-
-\begin_layout Enumerate
-Brief description of the acoustic environment
-\end_layout
-
-\begin_layout Enumerate
-The audio file itself.
+\begin_layout Section
+Loudness discrimination
 \end_layout
 
 \begin_layout Standard
-We will calculate:
+Power and decibels
 \end_layout
 
-\begin_layout Enumerate
-RMS amplitude (dbFS) – overall recorded signal level
-\end_layout
-
-\begin_layout Enumerate
-Peak amplitude – identification of transient sounds and clipping
-\end_layout
-
-\begin_layout Enumerate
-A-weighted equivalent level – approximation of perceived sound level,
- expressed as SPL only with appropriate calibration
-\end_layout
-
-\begin_layout Enumerate
-Spectrum – dominant noise frequencies
-\end_layout
-
-\begin_layout Enumerate
-Level variation over time – distinguishing steady background noise from intermittent events
+\begin_layout Section*
+Laboratory Report
 \end_layout
 
 \begin_layout Standard
-The winning team will receive a nominal prize.
+Due on .....submitted through Canvas
 \end_layout
 
 \end_body
