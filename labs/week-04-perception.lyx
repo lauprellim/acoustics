@@ -191,7 +191,7 @@ Simultaneous
 \end_layout
 
 \begin_layout Standard
-Comparing sound levels measured simultaneously by different smartphones and Pi Zeros
+Comparing sound levels measured simultaneously by different phones using phyphox and Pi Zeros
 \end_layout
 
 \begin_layout Section
@@ -199,7 +199,7 @@ Attenuation
 \end_layout
 
 \begin_layout Standard
-Investigating sound attenuation at different distances from a loudspeaker using Pi Zero network
+Investigating sound attenuation at different distances from a loudspeaker using Pi Zeros
 \end_layout
 
 \begin_layout Section

@@ -179,7 +179,7 @@ Slinky,
 \end_layout
 
 \begin_layout Section
-Wave Propogation
+Wave Propagation
 \end_layout
 
 \begin_layout Standard
@@ -191,7 +191,7 @@ Impedance
 \end_layout
 
 \begin_layout Standard
-sdfsdf
+Ropes
 \end_layout
 
 \begin_layout Section
@@ -199,11 +199,16 @@ Measuring speed of sound
 \end_layout
 
 \begin_layout Standard
-sdfsdf
+Bounce ping off surface;
+ measure with sound recorder
 \end_layout
 
 \begin_layout Section
 Standing Waves
+\end_layout
+
+\begin_layout Standard
+Low-frequency wave from subwoofer
 \end_layout
 
 \begin_layout Section*
