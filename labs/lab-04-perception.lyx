@@ -187,19 +187,19 @@ Interpreting equal-loudness contours,
 \end_layout
 
 \begin_layout Section
-Simultaneous
-\end_layout
-
-\begin_layout Standard
-Comparing sound levels measured simultaneously by different phones using phyphox and Pi Zeros
-\end_layout
-
-\begin_layout Section
 Attenuation
 \end_layout
 
 \begin_layout Standard
 Investigate sound attenuation at different distances from a loudspeaker using Pi Zeros
+\end_layout
+
+\begin_layout Section
+Masking
+\end_layout
+
+\begin_layout Standard
+At what point is a sound masked by another sound?
 \end_layout
 
 \begin_layout Section

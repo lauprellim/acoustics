@@ -477,12 +477,13 @@ Where
 \begin_inset Formula $c$
 \end_inset
 
-= the speed of sound,
+ = the speed of sound,
  and 
 \begin_inset Formula $L$
 \end_inset
 
- = the length of the tube in cm.
+ = the length of the tube in meters.
+ The speed of sound at sea level and at 20°C is 343 m/sec.
 \end_layout
 
 \begin_layout Standard
