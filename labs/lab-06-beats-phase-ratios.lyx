@@ -130,7 +130,18 @@ Beats,
  frequency ratios and tuning systems.
  Generate and combine pairs of sinusoidal tones.
  Tuning systems (Just,
- pythagorean...)
+ equal temperament...)
+\end_layout
+
+\begin_layout Section*
+Terms
+\end_layout
+
+\begin_layout Standard
+phase,
+ combination tone,
+ just,
+ equal temperament
 \end_layout
 
 \begin_layout Section*
