@@ -154,7 +154,7 @@ Lab 4:
 
 \begin_layout Date
 Thursday,
- 4 February 2026
+ 4 February 2027
 \end_layout
 
 \begin_layout Section*
@@ -166,6 +166,15 @@ Decibels,
  phons,
  equal-loudness contours,
  and environmental sound.
+\end_layout
+
+\begin_layout Section*
+Reference
+\end_layout
+
+\begin_layout Standard
+Rossing,
+ chapters 6 and 30 (environmental sound)
 \end_layout
 
 \begin_layout Section*
@@ -187,11 +196,12 @@ Materials
 \end_layout
 
 \begin_layout Standard
-Audio system(s) in room 109...
+Audio system(s) in room 109,
+ Raspberry Pi Zero 2W recorders
 \end_layout
 
 \begin_layout Section
-Review
+Equal-Loudness Contours
 \end_layout
 
 \begin_layout Standard
@@ -237,7 +247,9 @@ Do not deliberately introduce sounds into the environment;
 \end_layout
 
 \begin_layout Enumerate
-Hold the microphone stationary during recording;
+Place the microphone on a stationary place (i.e.,
+ table,
+ floor) during recording;
 \end_layout
 
 \begin_layout Enumerate
@@ -252,42 +264,8 @@ Avoid recording any conversations or entering any restrictive or dangerous space
 \end_layout
 
 \begin_layout Standard
-Upload the samples you think are the loudest and quietest to the server.
- You should only upload two samples in total.
- We may make a final measurement using the same dedicated instrument under comparable conditions.
-\end_layout
-
-\begin_layout Standard
-For each of the two samples you upload to my server,
- you should prepare to provide the following information:
-\end_layout
-
-\begin_layout Enumerate
-Team identifier
-\end_layout
-
-\begin_layout Enumerate
-Building and room number
-\end_layout
-
-\begin_layout Enumerate
-Recording timestamp
-\end_layout
-
-\begin_layout Enumerate
-Recording device and model
-\end_layout
-
-\begin_layout Enumerate
-Brief description of the acoustic environment
-\end_layout
-
-\begin_layout Enumerate
-The audio file itself.
-\end_layout
-
-\begin_layout Standard
-We will calculate:
+In class together,
+ we will use our tools to calculate:
 \end_layout
 
 \begin_layout Enumerate
@@ -316,11 +294,334 @@ The winning team will receive a nominal prize.
 \end_layout
 
 \begin_layout Section*
-Laboratory Report
+Assignment After Class
 \end_layout
 
 \begin_layout Standard
-Due on .....submitted through Canvas
+Working with your partner,
+ use your assigned Raspberry Pi acoustic recorder to collect several 10-second recordings from different locations around campus.
+ Try to find both unusually loud and unusually quiet environments.
+\end_layout
+
+\begin_layout Standard
+For each recording:
+\end_layout
+
+\begin_layout Enumerate
+Record the location and approximate time in the table below.
+\end_layout
+
+\begin_layout Enumerate
+If possible,
+ use Phyphox to estimate the sound pressure level and enter your measurement.
+\end_layout
+
+\begin_layout Enumerate
+Mark your candidate for the loudest recording with ★L and your candidate for the quietest recording with ★Q.
+\end_layout
+
+\begin_layout Enumerate
+You can collect up to six recordings.
+ Keep them in the same order as the take numbers in your table.
+\end_layout
+
+\begin_layout Enumerate
+Return your recording unit and completed manifest to the instructor on Thursday.
+ The WAV files will be retrieved and analyzed using the course acoustics website.
+\end_layout
+
+\begin_layout Standard
+No separate laboratory report or calculations are required.
+\end_layout
+
+\begin_layout Standard
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="7" columns="4">
+<features borderColor="default" oddRowsColor="default" evenRowsColor="default" tabularvalignment="middle">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" width="3in" color="default">
+<column alignment="center" valignment="top" color="default">
+<column alignment="center" valignment="top" color="default">
+<row color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Take
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Location
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Approximate dB
+\end_layout
+
+\begin_layout Plain Layout
+measured by phyphox
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Loudest/
+\end_layout
+
+\begin_layout Plain Layout
+quietist?
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row bottomspace="0.5in" color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row bottomspace="0.5in" color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row bottomspace="0.5in" color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row bottomspace="0.5in" color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row bottomspace="0.5in" color="default">
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+5
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row bottomspace="0.5in" color="default">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
 \end_layout
 
 \end_body

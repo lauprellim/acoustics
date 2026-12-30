@@ -115,7 +115,7 @@ Lab 5:
 
 \begin_layout Date
 Thursday,
- 11 February 2026
+ 11 February 2027
 \end_layout
 
 \begin_layout Section*
@@ -124,7 +124,17 @@ Objectives
 
 \begin_layout Standard
 Record several different instruments (and singers) singing the same pitch.
- Compare their spectra.
+ Compare their spectra and other quantifiable qualities using the tools on the acoustics web site.
+\end_layout
+
+\begin_layout Section*
+Reference
+\end_layout
+
+\begin_layout Standard
+Rossing,
+ chapter 7:
+ pitch and timbre
 \end_layout
 
 \begin_layout Section*
@@ -133,7 +143,7 @@ Terms
 
 \begin_layout Standard
 spectrum,
- 
+ formant
 \end_layout
 
 \begin_layout Section*
@@ -151,7 +161,25 @@ Record
 \end_layout
 
 \begin_layout Standard
-Record the same pitch.
+Record the same pitch:
+ middle C (262Hz).
+ The instruments and voice types we will record are chosen from the following list:
+ piano,
+ harpsichord,
+ violin,
+ violoncello,
+ B-flat clarinet,
+ Horn in F,
+ tenor singer,
+ alto singer (
+\begin_inset Quotes eld
+\end_inset
+
+ah
+\begin_inset Quotes erd
+\end_inset
+
+ vowel only!)
 \end_layout
 
 \begin_layout Section

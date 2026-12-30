@@ -117,7 +117,7 @@ Lab 6:
 
 \begin_layout Date
 Thursday,
- 18 February 2026
+ 18 February 2027
 \end_layout
 
 \begin_layout Section*
@@ -133,12 +133,26 @@ Beats,
  equal temperament...)
 \end_layout
 
+\begin_layout Standard
+Can we hear a frequency that we cannot find in the spectrum of the sound entering our ears?
+\end_layout
+
+\begin_layout Section*
+Reference
+\end_layout
+
+\begin_layout Standard
+Rossing,
+ chapters 8 and 9
+\end_layout
+
 \begin_layout Section*
 Terms
 \end_layout
 
 \begin_layout Standard
-phase,
+linear and nonlinear distortion,
+ phase,
  combination tone,
  just,
  equal temperament
@@ -151,7 +165,7 @@ Materials
 \begin_layout Standard
 Recorders and tone generators,
  room 109.
- Max/MSP patch(es)
+ Max/MSP patch(es)...?
 \end_layout
 
 \begin_layout Section
@@ -173,6 +187,14 @@ sdfsdf
 \begin_layout Section
 Just vs.
  equal temperament
+\end_layout
+
+\begin_layout Standard
+Play the same MIDI file in two different tuning systems;
+ compare results.
+ Different historical repertoires:
+ just = some 16th century piece,
+ ET = something from the late 19th century?
 \end_layout
 
 \begin_layout Section*

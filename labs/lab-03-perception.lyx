@@ -154,7 +154,7 @@ Lab 3:
 
 \begin_layout Date
 Thursday,
- 28 January 2026
+ 28 January 2027
 \end_layout
 
 \begin_layout Section*
@@ -165,6 +165,15 @@ Objectives
 Frequency and loudness discrimination,
  human perception.
  Anatomy of human ear & auditory system.
+\end_layout
+
+\begin_layout Section*
+Reference
+\end_layout
+
+\begin_layout Standard
+Rossing,
+ chapter 5
 \end_layout
 
 \begin_layout Section*
@@ -188,20 +197,74 @@ Audio system(s) in room 109...
 https://www.merckmanuals.com/professional/multimedia/3dmodel/middle-ear-and-inner-ear
 \end_layout
 
-\begin_layout Section
-Pitch discrimination
+\begin_layout Standard
+Frequency calculator
 \end_layout
 
 \begin_layout Standard
-critical bands
+Amplitude calculator
 \end_layout
 
 \begin_layout Section
-Loudness discrimination
+Lab setup 
 \end_layout
 
 \begin_layout Standard
-Power and decibels?
+Calibration of loudspeakers – particularly for loudness!
+\end_layout
+
+\begin_layout Section
+Testing regime
+\end_layout
+
+\begin_layout Subsection
+Warmups
+\end_layout
+
+\begin_layout Standard
+There are three warmup pitch tests;
+ no warmup loudness tests.
+\end_layout
+
+\begin_layout Subsection
+Pitch
+\end_layout
+
+\begin_layout Standard
+Trials 1-23.
+ Center pitch = 440Hz.
+\begin_inset Formula 
+\[
+\pm5,\pm10,\pm20,\pm40,\pm80\mbox{ cents}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Loudness
+\end_layout
+
+\begin_layout Standard
+Trials 24-39:
+\begin_inset Formula 
+\[
+\Delta L=\pm1,\pm2,\pm3,\pm6\mbox{dB}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Data verification
+\end_layout
+
+\begin_layout Standard
+Data will be provided in CSV format (?)
 \end_layout
 
 \begin_layout Section*

@@ -154,7 +154,7 @@ Week 1:
 
 \begin_layout Date
 Thursday,
- 14 January 2026
+ 14 January 2027
 \end_layout
 
 \begin_layout Section*
@@ -165,6 +165,15 @@ Objectives
 Investigate the relationships between the physical dimensions of vibrating systems and the frequencies they produce.
  We will work with whistles of different lengths and a Baroque violin,
  comparing experimentally measured frequencies with theoretical predictions.
+\end_layout
+
+\begin_layout Section*
+Reference
+\end_layout
+
+\begin_layout Standard
+Rossing,
+ chapters 1 and 2.
 \end_layout
 
 \begin_layout Section*
@@ -245,6 +254,7 @@ Record your results in the table below.
 \end_layout
 
 \begin_layout Standard
+\align center
 \begin_inset Tabular
 <lyxtabular version="3" rows="5" columns="4">
 <features tabularvalignment="middle">
@@ -298,7 +308,7 @@ Predicted (Hz)
 \end_inset
 </cell>
 </row>
-<row>
+<row bottomspace="0.5in">
 <cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
 \begin_inset Text
 
@@ -336,7 +346,7 @@ Open
 \end_inset
 </cell>
 </row>
-<row>
+<row bottomspace="0.5in">
 <cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
 \begin_inset Text
 
@@ -374,7 +384,7 @@ Closed
 \end_inset
 </cell>
 </row>
-<row>
+<row bottomspace="0.5in">
 <cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
 \begin_inset Text
 
@@ -412,7 +422,7 @@ Open
 \end_inset
 </cell>
 </row>
-<row>
+<row bottomspace="0.5in">
 <cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
 \begin_inset Text
 
@@ -518,6 +528,12 @@ Vibrating strings
 Procedure
 \end_layout
 
+\begin_layout Standard
+I think I would rather get a gut G string,
+ do all the measurements,
+ and ask what the tension would be if I brought the violin up from A=415 to A=440.
+\end_layout
+
 \begin_layout Enumerate
 Measure the vibrating length of the Baroque violin's open A string.
 \end_layout
@@ -540,6 +556,7 @@ Using the measured open-string frequency as a reference,
 \end_layout
 
 \begin_layout Standard
+\align center
 \begin_inset Tabular
 <lyxtabular version="3" rows="4" columns="4">
 <features tabularvalignment="middle">
@@ -625,7 +642,6 @@ Open A
 \begin_inset Text
 
 \begin_layout Plain Layout
-—
 
 \end_layout
 
