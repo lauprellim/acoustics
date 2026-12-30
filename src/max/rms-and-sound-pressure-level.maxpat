@@ -19,7 +19,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 154.0, 16.0, 700.0, 28.0 ],
+                    "patching_rect": [ 154.0, 16.0, 446.0, 28.0 ],
                     "text": "RMS PRESSURE  →  SOUND PRESSURE LEVEL"
                 }
             },
@@ -30,7 +30,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 154.0, 49.0, 930.0, 19.0 ],
+                    "patching_rect": [ 154.0, 49.0, 558.0, 19.0 ],
                     "text": "Virtual acoustic-pressure simulator | values are pascals, not digital full scale or actual microphone measurements"
                 }
             },
@@ -53,7 +53,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 160.0, 264.0, 200.0, 19.0 ],
+                    "patching_rect": [ 160.0, 264.0, 136.0, 19.0 ],
                     "text": "Target RMS pressure (Pa)"
                 }
             },
@@ -89,7 +89,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 636.0, 116.0, 84.0, 19.0 ],
+                    "patching_rect": [ 606.0, 287.5, 84.0, 19.0 ],
                     "text": "Frequency (Hz)"
                 }
             },
@@ -104,7 +104,7 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 697.0, 125.0, 130.0, 22.0 ]
+                    "patching_rect": [ 692.0, 286.0, 130.0, 22.0 ]
                 }
             },
             {
@@ -114,7 +114,7 @@
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 697.0, 92.5, 124.0, 22.0 ],
+                    "patching_rect": [ 692.0, 253.0, 124.0, 22.0 ],
                     "text": "loadmess 1000."
                 }
             },
@@ -125,7 +125,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 159.0, 121.0, 290.0, 19.0 ],
+                    "patching_rect": [ 159.0, 121.0, 177.0, 19.0 ],
                     "text": "Presets: click to set RMS pressure"
                 }
             },
@@ -247,7 +247,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 479.0, 93.0, 295.0, 21.0 ],
+                    "patching_rect": [ 468.0, 209.0, 295.0, 21.0 ],
                     "text": "2. Generate the pressure waveform"
                 }
             },
@@ -258,7 +258,7 @@
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 479.0, 155.0, 195.0, 22.0 ],
+                    "patching_rect": [ 474.0, 316.0, 195.0, 22.0 ],
                     "text": "expr $f1 * sqrt(2.)"
                 }
             },
@@ -269,7 +269,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 479.0, 186.0, 230.0, 19.0 ],
+                    "patching_rect": [ 474.0, 347.0, 230.0, 19.0 ],
                     "text": "Sine peak pressure A (Pa)"
                 }
             },
@@ -282,7 +282,7 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 479.0, 208.0, 135.0, 22.0 ]
+                    "patching_rect": [ 474.0, 369.0, 135.0, 22.0 ]
                 }
             },
             {
@@ -292,7 +292,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "signal" ],
-                    "patching_rect": [ 697.0, 155.0, 120.0, 22.0 ],
+                    "patching_rect": [ 692.0, 316.0, 120.0, 22.0 ],
                     "text": "cycle~ 1000."
                 }
             },
@@ -303,7 +303,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "signal" ],
-                    "patching_rect": [ 697.0, 191.0, 95.0, 22.0 ],
+                    "patching_rect": [ 692.0, 352.0, 95.0, 22.0 ],
                     "text": "*~"
                 }
             },
@@ -314,7 +314,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 479.0, 252.0, 310.0, 19.0 ],
+                    "patching_rect": [ 474.0, 413.0, 310.0, 19.0 ],
                     "text": "Simulated pressure waveform (Pa)"
                 }
             },
@@ -325,7 +325,7 @@
                     "maxclass": "scope~",
                     "numinlets": 2,
                     "numoutlets": 0,
-                    "patching_rect": [ 479.0, 276.0, 310.0, 133.0 ],
+                    "patching_rect": [ 474.0, 437.0, 310.0, 133.0 ],
                     "range": [ -0.35, 0.35 ]
                 }
             },
@@ -337,7 +337,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 297.0, 413.0, 330.0, 29.0 ],
+                    "patching_rect": [ 464.0, 587.0, 330.0, 29.0 ],
                     "text": "Scope range fixed at ±0.35 Pa; tiny signals may appear flat.\nScope shows instantaneous pressure; RMS is measured below."
                 }
             },
@@ -349,7 +349,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 844.0, 98.0, 251.0, 21.0 ],
+                    "patching_rect": [ 839.0, 259.0, 251.0, 21.0 ],
                     "text": "3. Measure RMS and convert to dB SPL"
                 }
             },
@@ -360,7 +360,7 @@
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "signal" ],
-                    "patching_rect": [ 844.0, 155.0, 185.0, 22.0 ],
+                    "patching_rect": [ 839.0, 316.0, 185.0, 22.0 ],
                     "text": "average~ 8192 rms"
                 }
             },
@@ -371,7 +371,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "float" ],
-                    "patching_rect": [ 844.0, 191.0, 138.0, 22.0 ],
+                    "patching_rect": [ 839.0, 352.0, 138.0, 22.0 ],
                     "text": "snapshot~ 250"
                 }
             },
@@ -382,7 +382,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 844.0, 236.0, 240.0, 19.0 ],
+                    "patching_rect": [ 839.0, 397.0, 240.0, 19.0 ],
                     "text": "Measured RMS pressure (Pa)"
                 }
             },
@@ -395,7 +395,7 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 869.0, 262.0, 160.0, 22.0 ]
+                    "patching_rect": [ 864.0, 423.0, 160.0, 22.0 ]
                 }
             },
             {
@@ -405,7 +405,7 @@
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 869.0, 299.0, 150.0, 22.0 ],
+                    "patching_rect": [ 864.0, 460.0, 150.0, 22.0 ],
                     "text": "expr $f1 * 1000."
                 }
             },
@@ -416,7 +416,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 885.0, 331.5, 250.0, 19.0 ],
+                    "patching_rect": [ 880.0, 492.0, 250.0, 19.0 ],
                     "text": "Same RMS pressure (mPa)"
                 }
             },
@@ -429,7 +429,7 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 869.0, 354.0, 160.0, 22.0 ]
+                    "patching_rect": [ 864.0, 515.0, 160.0, 22.0 ]
                 }
             },
             {
@@ -439,7 +439,7 @@
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 844.0, 399.0, 171.0, 22.0 ],
+                    "patching_rect": [ 839.0, 560.0, 171.0, 22.0 ],
                     "text": "expr 20. * log10($f1 / 0.00002)"
                 }
             },
@@ -450,7 +450,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 844.0, 436.0, 270.0, 19.0 ],
+                    "patching_rect": [ 839.0, 597.0, 270.0, 19.0 ],
                     "text": "Sound pressure level (dB SPL)"
                 }
             },
@@ -463,7 +463,7 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 844.0, 462.0, 165.0, 22.0 ]
+                    "patching_rect": [ 839.0, 623.0, 165.0, 22.0 ]
                 }
             },
             {
@@ -473,7 +473,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 844.0, 497.0, 315.0, 19.0 ],
+                    "patching_rect": [ 839.0, 658.0, 315.0, 19.0 ],
                     "text": "L = 20 log10(p_rms / 0.000020 Pa)"
                 }
             },
@@ -484,7 +484,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 844.0, 521.0, 305.0, 19.0 ],
+                    "patching_rect": [ 839.0, 682.0, 305.0, 19.0 ],
                     "text": "Reference: 20 µPa RMS = 0 dB SPL"
                 }
             },
@@ -495,7 +495,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "signal" ],
-                    "patching_rect": [ 697.0, 228.0, 94.0, 22.0 ],
+                    "patching_rect": [ 692.0, 389.0, 94.0, 22.0 ],
                     "text": "*~ 0."
                 }
             },
@@ -505,7 +505,7 @@
                     "maxclass": "ezdac~",
                     "numinlets": 2,
                     "numoutlets": 0,
-                    "patching_rect": [ 479.0, 616.0, 45.0, 45.0 ]
+                    "patching_rect": [ 305.0, 501.0, 69.0, 69.0 ]
                 }
             },
             {

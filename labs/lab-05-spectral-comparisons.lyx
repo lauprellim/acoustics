@@ -151,13 +151,41 @@ Materials
 \end_layout
 
 \begin_layout Standard
-Instruments,
+Basic signal explorer,
+ Instruments,
  recorders,
  room 109
 \end_layout
 
 \begin_layout Section
-Record
+Waveform comparison
+\end_layout
+
+\begin_layout Standard
+Using the Basic signal explorer on our acoustics site,
+ try each of the following waveforms:
+ sine,
+ square,
+ sawtooth,
+ triangle,
+ white nose and pink noise.
+ When listening to these waveforms,
+ keep the volume on headphones or loudspeakers to minimum first,
+ then slowly bring the 
+\begin_inset Quotes eld
+\end_inset
+
+Listening level
+\begin_inset Quotes erd
+\end_inset
+
+ control up on the online app.
+ Try many different frequencies and amplitudes,
+ and record your observations.
+\end_layout
+
+\begin_layout Section
+Record middle C
 \end_layout
 
 \begin_layout Standard
@@ -183,7 +211,7 @@ ah
 \end_layout
 
 \begin_layout Section
-Compare
+Compare different instruments
 \end_layout
 
 \begin_layout Standard

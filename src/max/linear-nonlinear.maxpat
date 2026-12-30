@@ -9,8 +9,29 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 376.0, 95.0, 1110.0, 801.0 ],
+        "rect": [ 119.0, 95.0, 1110.0, 801.0 ],
         "boxes": [
+            {
+                "box": {
+                    "id": "obj-10",
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 527.0, 298.0, 111.0, 20.0 ],
+                    "text": "coefficient (0. - 10.)"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-6",
+                    "linecount": 3,
+                    "maxclass": "comment",
+                    "numinlets": 1,
+                    "numoutlets": 0,
+                    "patching_rect": [ 322.0, 307.0, 61.0, 47.0 ],
+                    "text": "Linear\nQuadratic\nCubic"
+                }
+            },
             {
                 "box": {
                     "disabled": [ 0, 0, 0 ],
@@ -21,9 +42,9 @@
                     "numoutlets": 1,
                     "outlettype": [ "" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 160.0, 486.0, 18.0, 50.0 ],
+                    "patching_rect": [ 298.0, 306.0, 18.0, 50.0 ],
                     "size": 3,
-                    "value": 0
+                    "value": 2
                 }
             },
             {
@@ -37,7 +58,7 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 660.2150828838348, 385.44087624549866, 50.0, 22.0 ]
+                    "patching_rect": [ 470.0, 295.0, 50.0, 22.0 ]
                 }
             },
             {
@@ -47,7 +68,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 660.2150828838348, 412.9032440185547, 32.0, 22.0 ],
+                    "patching_rect": [ 470.0, 331.0, 32.0, 22.0 ],
                     "text": "a $1"
                 }
             },
@@ -68,15 +89,47 @@
                             "modernui": 1
                         },
                         "classnamespace": "dsp.gen",
-                        "rect": [ 806.0, 446.0, 600.0, 450.0 ],
+                        "rect": [ 775.0, 218.0, 600.0, 450.0 ],
                         "boxes": [
+                            {
+                                "box": {
+                                    "fontsize": 12.0,
+                                    "hidden": 1,
+                                    "id": "nonlin_form",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 61.0, 198.0, 111.0, 20.0 ],
+                                    "text": "y(t) = x(t) + a*x(t)^2"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-7",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 201.0, 304.0, 37.0, 20.0 ],
+                                    "text": "cubic"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-5",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 46.0, 304.0, 58.0, 20.0 ],
+                                    "text": "quadratic"
+                                }
+                            },
                             {
                                 "box": {
                                     "id": "obj-2",
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 282.0, 340.0, 35.0, 22.0 ],
+                                    "patching_rect": [ 202.0, 273.0, 35.0, 22.0 ],
                                     "text": "out 2"
                                 }
                             },
@@ -87,7 +140,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 50.0, 213.0, 122.0, 22.0 ],
+                                    "patching_rect": [ 50.0, 168.0, 122.0, 22.0 ],
                                     "text": "+"
                                 }
                             },
@@ -98,7 +151,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 50.0, 151.0, 91.0, 22.0 ],
+                                    "patching_rect": [ 50.0, 134.0, 91.0, 22.0 ],
                                     "text": "*"
                                 }
                             },
@@ -135,7 +188,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 276.0, 126.0, 288.0, 151.0 ]
+                                    "patching_rect": [ 202.0, 98.0, 288.0, 151.0 ]
                                 }
                             },
                             {
@@ -155,7 +208,7 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 50.0, 340.0, 35.0, 22.0 ],
+                                    "patching_rect": [ 50.0, 273.0, 35.0, 22.0 ],
                                     "text": "out 1"
                                 }
                             }
@@ -221,7 +274,7 @@
                             }
                         ]
                     },
-                    "patching_rect": [ 639.7849744558334, 443.01077222824097, 36.0, 22.0 ],
+                    "patching_rect": [ 470.0, 368.0, 105.0, 22.0 ],
                     "text": "gen~",
                     "varname": "gen~_AA"
                 }
@@ -233,7 +286,7 @@
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 989.0, 734.0, 81.0, 22.0 ],
+                    "patching_rect": [ 163.0, 494.0, 81.0, 22.0 ],
                     "text": "loadmess -90"
                 }
             },
@@ -247,7 +300,7 @@
                     "orientation": 1,
                     "outlettype": [ "signal", "signal", "", "float", "list" ],
                     "parameter_enable": 1,
-                    "patching_rect": [ 843.0107898712158, 743.0107854604721, 136.0, 47.0 ],
+                    "patching_rect": [ 59.0, 528.0, 136.0, 47.0 ],
                     "saved_attribute_attributes": {
                         "valueof": {
                             "parameter_longname": "live.gain~",
@@ -269,7 +322,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 48.0, 20.0, 900.0, 28.0 ],
+                    "patching_rect": [ 48.0, 20.0, 482.0, 28.0 ],
                     "text": "LAB 6   |   LINEAR vs. NONLINEAR SIGNAL SYSTEMS"
                 }
             },
@@ -280,7 +333,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 48.0, 58.0, 1000.0, 21.0 ],
+                    "patching_rect": [ 48.0, 58.0, 505.0, 21.0 ],
                     "text": "Two sinusoids -> linear superposition, or the same signal passed through y = x + a*x*x"
                 }
             },
@@ -291,7 +344,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 99.0, 83.0, 220.0, 20.0 ],
+                    "patching_rect": [ 385.0, 90.0, 147.0, 20.0 ],
                     "text": "FIRST FREQUENCY (Hz)"
                 }
             },
@@ -302,7 +355,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 593.0, 83.0, 220.0, 20.0 ],
+                    "patching_rect": [ 603.2150828838348, 94.0, 164.0, 20.0 ],
                     "text": "SECOND FREQUENCY (Hz)"
                 }
             },
@@ -313,7 +366,7 @@
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 150.0, 104.0, 100.0, 22.0 ],
+                    "patching_rect": [ 385.0, 115.0, 100.0, 22.0 ],
                     "text": "loadmess 700"
                 }
             },
@@ -324,7 +377,7 @@
                     "numinlets": 1,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 648.0, 104.0, 100.0, 22.0 ],
+                    "patching_rect": [ 602.0, 115.0, 100.0, 22.0 ],
                     "text": "loadmess 900"
                 }
             },
@@ -337,7 +390,7 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 150.0, 135.0, 95.0, 22.0 ]
+                    "patching_rect": [ 385.0, 146.0, 95.0, 22.0 ]
                 }
             },
             {
@@ -349,7 +402,7 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 648.0, 135.0, 95.0, 22.0 ]
+                    "patching_rect": [ 602.0, 146.0, 95.0, 22.0 ]
                 }
             },
             {
@@ -359,7 +412,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "signal" ],
-                    "patching_rect": [ 150.0, 187.0, 110.0, 22.0 ],
+                    "patching_rect": [ 385.0, 175.0, 110.0, 22.0 ],
                     "text": "cycle~ 700"
                 }
             },
@@ -370,7 +423,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "signal" ],
-                    "patching_rect": [ 648.0, 187.0, 110.0, 22.0 ],
+                    "patching_rect": [ 602.0, 175.0, 110.0, 22.0 ],
                     "text": "cycle~ 900"
                 }
             },
@@ -381,7 +434,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "signal" ],
-                    "patching_rect": [ 150.0, 233.0, 100.0, 22.0 ],
+                    "patching_rect": [ 384.0, 207.0, 100.0, 22.0 ],
                     "text": "*~ 0.25"
                 }
             },
@@ -392,7 +445,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "signal" ],
-                    "patching_rect": [ 648.0, 233.0, 100.0, 22.0 ],
+                    "patching_rect": [ 602.0, 207.0, 100.0, 22.0 ],
                     "text": "*~ 0.25"
                 }
             },
@@ -403,7 +456,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "signal" ],
-                    "patching_rect": [ 390.0, 301.0, 90.0, 22.0 ],
+                    "patching_rect": [ 384.0, 244.0, 237.0, 22.0 ],
                     "text": "+~"
                 }
             },
@@ -414,52 +467,21 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 448.0, 330.1075414419174, 232.0, 20.0 ],
+                    "patching_rect": [ 623.0, 245.0, 232.0, 20.0 ],
                     "text": "x(t) = 0.25 sin(2 pi f1 t) + 0.25 sin(2 pi f2 t)"
                 }
             },
             {
                 "box": {
                     "fontsize": 12.0,
-                    "id": "linlabel",
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 130.0, 404.0, 240.0, 20.0 ],
-                    "text": "PATH 1: LINEAR (unchanged)"
-                }
-            },
-            {
-                "box": {
-                    "fontsize": 12.0,
                     "id": "nonlabel",
+                    "linecount": 2,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 636.5591678619385, 363.44087624549866, 370.0, 20.0 ],
-                    "text": "PATH 2: NONLINEAR (quadratic)"
-                }
-            },
-            {
-                "box": {
-                    "fontsize": 12.0,
-                    "id": "nonlin_form",
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 745.0, 520.0, 310.0, 20.0 ],
-                    "text": "y(t) = x(t) + a*x(t)^2"
-                }
-            },
-            {
-                "box": {
-                    "fontsize": 12.0,
-                    "id": "swlabel",
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 106.0, 452.0, 260.0, 20.0 ],
-                    "text": "OFF: linear     ON: nonlinear"
+                    "patching_rect": [ 592.2150828838348, 368.0, 186.0, 33.0 ],
+                    "presentation_linecount": 2,
+                    "text": "Paths 2 and 3: quadratic and cubic nonlinear transformations"
                 }
             },
             {
@@ -469,7 +491,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "int" ],
-                    "patching_rect": [ 160.0, 541.0, 60.0, 22.0 ],
+                    "patching_rect": [ 298.0, 361.0, 60.0, 22.0 ],
                     "text": "+ 1"
                 }
             },
@@ -480,19 +502,8 @@
                     "numinlets": 4,
                     "numoutlets": 1,
                     "outlettype": [ "signal" ],
-                    "patching_rect": [ 399.0, 585.0, 163.0, 22.0 ],
+                    "patching_rect": [ 298.0, 403.0, 277.0, 22.0 ],
                     "text": "selector~ 3 1 @ramptime 30."
-                }
-            },
-            {
-                "box": {
-                    "fontsize": 12.0,
-                    "id": "selhelp",
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 655.0, 590.0, 390.0, 20.0 ],
-                    "text": "selector~: input 1 = x; input 2 = x + a*x^2"
                 }
             },
             {
@@ -502,7 +513,7 @@
                     "numinlets": 3,
                     "numoutlets": 4,
                     "outlettype": [ "signal", "signal", "signal", "signal" ],
-                    "patching_rect": [ 400.0, 629.0, 111.0, 22.0 ],
+                    "patching_rect": [ 298.0, 439.0, 111.0, 22.0 ],
                     "text": "svf~ 20."
                 }
             },
@@ -513,7 +524,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 520.0, 633.0, 450.0, 20.0 ],
+                    "patching_rect": [ 417.0, 440.0, 310.0, 20.0 ],
                     "text": "DC-blocking highpass (does not create new frequencies)"
                 }
             },
@@ -525,18 +536,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 70.0, 706.0, 750.0, 190.0 ]
-                }
-            },
-            {
-                "box": {
-                    "fontsize": 12.0,
-                    "id": "spectrum_title",
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 70.0, 676.0, 590.0, 20.0 ],
-                    "text": "SPECTRUM: 0 to 2000 Hz (linear frequency axis)"
+                    "patching_rect": [ 328.6666666666667, 475.0, 750.0, 190.0 ]
                 }
             },
             {
@@ -546,7 +546,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "signal" ],
-                    "patching_rect": [ 847.0, 709.0, 88.0, 22.0 ],
+                    "patching_rect": [ 66.0, 494.0, 88.0, 22.0 ],
                     "text": "*~ 0.2"
                 }
             },
@@ -556,18 +556,7 @@
                     "maxclass": "ezdac~",
                     "numinlets": 2,
                     "numoutlets": 0,
-                    "patching_rect": [ 847.0, 804.0, 50.0, 50.0 ]
-                }
-            },
-            {
-                "box": {
-                    "fontsize": 12.0,
-                    "id": "outnote",
-                    "maxclass": "comment",
-                    "numinlets": 1,
-                    "numoutlets": 0,
-                    "patching_rect": [ 834.0, 856.0, 352.0, 20.0 ],
-                    "text": "Click to enable/disable audio. Begin with your system output low."
+                    "patching_rect": [ 57.0, 589.0, 50.0, 50.0 ]
                 }
             },
             {
@@ -577,8 +566,8 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 70.0, 921.0, 975.0, 21.0 ],
-                    "text": "Predict: linear = 700, 900 Hz only. Nonlinear adds 200, 1400, 1600, 1800 Hz."
+                    "patching_rect": [ 297.0, 676.0, 452.0, 21.0 ],
+                    "text": "Predict: linear = 700, 900 Hz only. Quadratic adds 200, 1400, 1600, 1800 Hz."
                 }
             },
             {
@@ -609,14 +598,14 @@
             {
                 "patchline": {
                     "destination": [ "outgain", 0 ],
-                    "order": 0,
+                    "order": 1,
                     "source": [ "hp", 1 ]
                 }
             },
             {
                 "patchline": {
                     "destination": [ "spectrum", 0 ],
-                    "order": 1,
+                    "order": 0,
                     "source": [ "hp", 1 ]
                 }
             },
