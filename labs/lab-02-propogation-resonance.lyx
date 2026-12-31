@@ -196,7 +196,8 @@ Materials
 Slinky,
  ropes,
  smartphone with phyphox,
- measuring tape.
+ measuring tape,
+ Echo Analyzer online.
 \end_layout
 
 \begin_layout Section
@@ -212,7 +213,7 @@ Impedance
 \end_layout
 
 \begin_layout Standard
-Basic demonstration
+Basic demonstration?
 \end_layout
 
 \begin_layout Section
@@ -221,7 +222,10 @@ Measuring speed of sound
 
 \begin_layout Standard
 Bounce ping off surface;
- measure with sound recorder
+ measure with sound recorder,
+ analyze online.
+ This will produce a waveform analysis and a short-time RMS envelope of your assigned WAV file.
+ 
 \end_layout
 
 \begin_layout Section
@@ -237,7 +241,10 @@ Laboratory Report
 \end_layout
 
 \begin_layout Standard
-Due on .....submitted through Canvas
+Submit a joint laboratory report of approximately 2-4 pages through Canvas by Thursday,
+ January 21.
+ Include in your report the PNG file that you generate using the online Echo Analyzer for your assigned ping.
+ Answer the following questions:
 \end_layout
 
 \end_body

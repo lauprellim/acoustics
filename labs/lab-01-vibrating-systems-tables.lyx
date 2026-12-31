@@ -194,11 +194,11 @@ Materials
 \end_layout
 
 \begin_layout Enumerate
-Baroque violin
+Baroque violin with gut strings
 \end_layout
 
 \begin_layout Enumerate
-Metric ruler
+Metric ruler and digital caliper
 \end_layout
 
 \begin_layout Enumerate
@@ -206,7 +206,7 @@ Smartphone with phyphox installed
 \end_layout
 
 \begin_layout Enumerate
-PHYS 170 online laboratory toolkit
+Online acoustics laboratory toolkit
 \end_layout
 
 \begin_layout Section
@@ -535,43 +535,42 @@ I think I would rather get a gut G string,
 \end_layout
 
 \begin_layout Enumerate
-Measure the vibrating length of the Baroque violin's open A string.
+Measure the vibrating length of the Baroque violin's open strings.
 \end_layout
 
 \begin_layout Enumerate
-Listen to the instructor playing the string and measure its fundamental frequency.
+Measure the diameter of the gut strings using a caliper.
 \end_layout
 
 \begin_layout Enumerate
-Repeat the measurement as the instructor stops the string at two different positions.
+Listen to the instructor playing each open string and measure its fundamental frequency.
 \end_layout
 
 \begin_layout Enumerate
-Measure the effective vibrating length of the string at each position.
-\end_layout
-
-\begin_layout Enumerate
-Using the measured open-string frequency as a reference,
- predict the frequencies of the shortened string.
+Using the formula for a vibrating string,
+ predict the amount of tension on the string.
 \end_layout
 
 \begin_layout Standard
 \align center
 \begin_inset Tabular
-<lyxtabular version="3" rows="4" columns="4">
+<lyxtabular version="3" rows="5" columns="7">
 <features tabularvalignment="middle">
-<column alignment="left" valignment="top" width="0pt">
+<column alignment="center" valignment="top" width="0pt">
+<column alignment="center" valignment="top" width="0pt">
+<column alignment="center" valignment="top" width="0pt">
+<column alignment="center" valignment="top" width="0pt">
 <column alignment="center" valignment="top" width="0pt">
 <column alignment="center" valignment="top" width="0pt">
 <column alignment="center" valignment="top" width="0pt">
 <row>
-<cell alignment="left" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \series bold
-String condition
+String
 \end_layout
 
 \end_inset
@@ -582,7 +581,19 @@ String condition
 \begin_layout Plain Layout
 
 \series bold
-Vibrating length (mm)
+Vibrating
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+length 
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+(mm)
 \end_layout
 
 \end_inset
@@ -593,29 +604,114 @@ Vibrating length (mm)
 \begin_layout Plain Layout
 
 \series bold
-Measured (Hz)
+String diameter
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+(mm)
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
 \series bold
-Predicted (Hz)
+Estimated
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+linear mass
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+density (
+\begin_inset Formula $\mu$
+\end_inset
+
+)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Predicted
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+Frequency
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+(Hz)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Predicted
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+Frequency
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+(Hz)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Tension
+\end_layout
+
+\begin_layout Plain Layout
+
+\series bold
+(Newtons)
 \end_layout
 
 \end_inset
 </cell>
 </row>
-<row>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" usebox="none">
+<row bottomspace="0.5in">
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-Open A
+E
 \end_layout
 
 \end_inset
@@ -638,7 +734,34 @@ Open A
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -648,12 +771,12 @@ Open A
 \end_inset
 </cell>
 </row>
-<row>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" usebox="none">
+<row bottomspace="0.5in">
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-Position 1
+A
 \end_layout
 
 \end_inset
@@ -676,7 +799,34 @@ Position 1
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -686,12 +836,12 @@ Position 1
 \end_inset
 </cell>
 </row>
-<row>
-<cell alignment="left" valignment="top" bottomline="true" leftline="true" usebox="none">
+<row bottomspace="0.5in">
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-Position 2
+D
 \end_layout
 
 \end_inset
@@ -714,7 +864,99 @@ Position 2
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" usebox="none">
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row bottomspace="0.5in">
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+G
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" bottomline="true" leftline="true" rightline="true" color="default" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -737,9 +979,6 @@ Theoretical model
 
 \begin_layout Standard
 The fundamental frequency of an ideal vibrating string is:
-\end_layout
-
-\begin_layout Standard
 \begin_inset Formula 
 \[
 f=\frac{1}{2L}\sqrt{{\frac{{T}}{\mu}}}
@@ -765,7 +1004,7 @@ where
 \begin_inset Formula $L$
 \end_inset
 
-is the length of the strings (meters),
+ is the length of the strings (meters),
  and 
 \begin_inset Formula $\mu$
 \end_inset
@@ -773,21 +1012,138 @@ is the length of the strings (meters),
  is the linear mass density of the string (kg/m).
 \end_layout
 
+\begin_layout Standard
+The same formula expressed in terms of 
+\begin_inset Formula $T$
+\end_inset
+
+,
+ is:
+\begin_inset Formula 
+\[
+T=4L^{2}f^{2}\mu
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The linear mass density depends on the diameter of the string.
+ We will use a material density value of of 
+\begin_inset Formula $\rho$
+\end_inset
+
+=1300kg/m^3.
+ Then,
+\begin_inset Formula 
+\[
+\mu=\rho\pi\left(\frac{d}{2}\right)^{2}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Where 
+\begin_inset Formula $d$
+\end_inset
+
+ is the diameter of the string in mm.
+\end_layout
+
 \begin_layout Section*
 Laboratory Report
 \end_layout
 
 \begin_layout Standard
-Submit a joint laboratory report of approximately one to two pages through Canvas by Tuesday,
- January 19.
+Submit a joint laboratory report of approximately 2-4 pages through Canvas by Thursday,
+ January 21.
+ Include your completed data tables and address the following questions.
 \end_layout
 
 \begin_layout Standard
-Include your completed data tables and address the following questions:
+The lab report must include the following main sections (IMRaD structure):
+\end_layout
+
+\begin_layout Enumerate
+
+\shape italic
+Background/Introduction.
+
+\shape default
+ Provide background context,
+ state the purpose of the experiment(s),
+ and present your hypothesis or expected outcome(s).
+\end_layout
+
+\begin_layout Enumerate
+
+\shape italic
+Methods
+\shape default
+.
+ Also sometimes called 
+\begin_inset Quotes eld
+\end_inset
+
+procedure
+\begin_inset Quotes erd
+\end_inset
+
+.
+ Explain what equipment was used and how the experiment was conducted,
+ in enough detail that someone else could replicate it.
+ Use the past tense.
+\end_layout
+
+\begin_layout Enumerate
+
+\shape italic
+Results
+\shape default
+.
+ Present the raw and processed data objectively,
+ using texts,
+ tables and graphs.
+ Avoid interpreting what the data means in this section.
+\end_layout
+
+\begin_layout Enumerate
+
+\shape italic
+Discussion
+\shape default
+.
+ Interpret your results,
+ state whether they support your hypothesis,
+ compare your findings to theoretical values,
+ and analyze possible sources of experimental error.
+\end_layout
+
+\begin_layout Enumerate
+
+\shape italic
+Conclusion
+\shape default
+.
+ One final paragaph that summarizes the main takeaways,
+ and how the experiment met its objectives.
+\end_layout
+
+\begin_layout Standard
+You should answer the following questions in the discussion section:
 \end_layout
 
 \begin_layout Enumerate
 How does changing the length of a whistle affect its fundamental frequency?
+\end_layout
+
+\begin_layout Enumerate
+How does closing or opening the end of the pipe affect the frequency that you hear?
 \end_layout
 
 \begin_layout Enumerate
@@ -796,11 +1152,15 @@ What is the theoretical frequency ratio between an open and a stopped pipe of id
 \end_layout
 
 \begin_layout Enumerate
+Why do you think there might be a discrepancy between the predicted values and the actual measured values?
+\end_layout
+
+\begin_layout Enumerate
 How closely did the measured violin frequencies agree with your predictions?
 \end_layout
 
 \begin_layout Enumerate
-Identify at least two possible reasons why the measured frequencies differed from the theoretical predictions.
+Identify (at least two possible reasons) why the measured frequencies differed from the theoretical predictions.
 \end_layout
 
 \end_body
