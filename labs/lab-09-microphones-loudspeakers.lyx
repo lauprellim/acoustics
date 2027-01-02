@@ -109,13 +109,13 @@
 \begin_body
 
 \begin_layout Title
-Lab 10:
- Speech Recognition and Synthesis
+Lab 9:
+ Microphones and Loudspeakers
 \end_layout
 
 \begin_layout Date
 Thursday,
- 15 April 2027
+ 8 April 2027
 \end_layout
 
 \begin_layout Section*
@@ -123,7 +123,8 @@ Objectives
 \end_layout
 
 \begin_layout Standard
-Understand speech recognition and synthesis.
+Understand the basic physics microphones and loudspeakers as mechanical,
+ acoustical and electrical devices.
 \end_layout
 
 \begin_layout Section*
@@ -131,7 +132,8 @@ Reference
 \end_layout
 
 \begin_layout Standard
-dfgdfg
+Rossing,
+ chapters 18-20 (selections)
 \end_layout
 
 \begin_layout Section*
@@ -155,7 +157,7 @@ Study
 \end_layout
 
 \begin_layout Standard
-dsfdsfg
+Use the patch on our acoustics web site under Lab 6.
 \end_layout
 
 \begin_layout Section
