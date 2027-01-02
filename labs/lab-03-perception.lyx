@@ -149,7 +149,7 @@
 
 \begin_layout Title
 Lab 3:
- Perception of Sound
+ Perception of Sound – Class Test
 \end_layout
 
 \begin_layout Date
@@ -162,9 +162,11 @@ Objectives
 \end_layout
 
 \begin_layout Standard
-Frequency and loudness discrimination,
- human perception.
- Anatomy of human ear & auditory system.
+We are going to conduct an informal test on students in the class to determine how good we are at discriminating frequency and loudness.
+ Students will be able to opt-out of the test if they wish.
+ No data will be recorded for future use;
+ no names will be associated with the data collected;
+ the data is solely for class use and must not be be used outside of PHYS 170.
 \end_layout
 
 \begin_layout Section*
@@ -181,8 +183,8 @@ Terms
 \end_layout
 
 \begin_layout Standard
-Anatomical terms,
- Fechner?
+Anatomical terms;
+ critical bands
 \end_layout
 
 \begin_layout Section*
@@ -198,11 +200,30 @@ https://www.merckmanuals.com/professional/multimedia/3dmodel/middle-ear-and-inne
 \end_layout
 
 \begin_layout Standard
+Acoustics web site – trial data recording system
+\end_layout
+
+\begin_layout Standard
 Frequency calculator
 \end_layout
 
 \begin_layout Standard
 Amplitude calculator
+\end_layout
+
+\begin_layout Section
+Considerations:
+ human subjects
+\end_layout
+
+\begin_layout Standard
+This is going to be an informal experimental test that involves several voluntary human subjects.
+ Ordinarily we would absolutely need IRB approval for this test,
+ but since we will not be publishing the results of our work,
+ this isn't necessary.
+ Also,
+ this is not exactly the most exacting scientific condition for a test of this nature,
+ so our results wouldn't be publishable anyway.
 \end_layout
 
 \begin_layout Section
@@ -218,16 +239,16 @@ Testing regime
 \end_layout
 
 \begin_layout Subsection
-Warmups
+Two pitch warmups
 \end_layout
 
 \begin_layout Standard
-There are three warmup pitch tests;
- no warmup loudness tests.
+There are two warmup pitch tests,
+ followed by 24 pitch tests.
 \end_layout
 
 \begin_layout Subsection
-Pitch
+Pitch tests
 \end_layout
 
 \begin_layout Standard
@@ -241,6 +262,14 @@ Trials 1-23.
 \end_inset
 
 
+\end_layout
+
+\begin_layout Subsection
+Two loudness warmups
+\end_layout
+
+\begin_layout Standard
+There are two warmup loudness tests.
 \end_layout
 
 \begin_layout Subsection

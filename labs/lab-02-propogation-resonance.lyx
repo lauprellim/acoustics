@@ -200,40 +200,67 @@ Slinky,
  Echo Analyzer online.
 \end_layout
 
-\begin_layout Section
-Wave propagation
-\end_layout
-
 \begin_layout Standard
-Slinky thing
+Ping generator,
+ microphone recorder,
+ electrical extension cords?
 \end_layout
 
 \begin_layout Section
-Impedance
+Preparation
 \end_layout
 
 \begin_layout Standard
-Basic demonstration?
+If time permits,
+ we will generate some standing waves with a subwoofer and measure them.
 \end_layout
 
 \begin_layout Section
-Measuring speed of sound
+Lab:
+ Measuring speed of sound
 \end_layout
 
 \begin_layout Standard
-Bounce ping off surface;
- measure with sound recorder,
- analyze online.
- This will produce a waveform analysis and a short-time RMS envelope of your assigned WAV file.
+We are going to empirically measure the speed of sound.
+ For this,
+ we need a ping from a loudspeaker and a sound recorder placed right near the sound source.
+ The general procedure is:
+\end_layout
+
+\begin_layout Enumerate
+Measure the distance from the loudspeaker to the reflective surface;
+\end_layout
+
+\begin_layout Enumerate
+Bounce an audio signal off that surface;
+\end_layout
+
+\begin_layout Enumerate
+Record both the ping and the reflection using one of our Zero 2W sound recorders;
+\end_layout
+
+\begin_layout Enumerate
+Analyze online.
+\end_layout
+
+\begin_layout Standard
+We are going to use several different frequencies of pings to see if this changes our measured speed of sound.
+ Each group will get a different frequency;
+ we will compare our results in class to see if the frequency of the ping changes the computed result.
+\end_layout
+
+\begin_layout Standard
+This can possibly be done outdoors at Mccloskey field.
  
 \end_layout
 
-\begin_layout Section
-Standing waves
+\begin_layout Standard
+Remember that we are measuring a round trip distance,
+ so we need to account for that in our calculation!
 \end_layout
 
 \begin_layout Standard
-Low-frequency wave from subwoofer
+The online analysis tool should produce a waveform analysis and a short-time RMS envelope of your assigned WAV file.
 \end_layout
 
 \begin_layout Section*
@@ -243,7 +270,7 @@ Laboratory Report
 \begin_layout Standard
 Submit a joint laboratory report of approximately 2-4 pages through Canvas by Thursday,
  January 28.
- This should only address activity 3:
+ This should only address activity 2:
  
 \begin_inset Quotes eld
 \end_inset
@@ -262,7 +289,20 @@ You should answer the following questions in the discussion section:
 \end_layout
 
 \begin_layout Enumerate
-How does ...
+What was the frequency of ping that you were assigned?
+\end_layout
+
+\begin_layout Enumerate
+Draw a diagram of the experimental setup and include it in your lab report.
+ A photograph might work too.
+\end_layout
+
+\begin_layout Enumerate
+Show all your calculations and accurately describe the frequency of your ping.
+\end_layout
+
+\begin_layout Enumerate
+What environmental factors affect the speed of sound?
 \end_layout
 
 \end_body
